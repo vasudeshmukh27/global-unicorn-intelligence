@@ -1,6 +1,0 @@
-file_name,grain,rows,purpose
-companies_clean.csv,One row per unicorn company,1074,Core company-level analytical dataset
-company_investors.csv,One row per company-investor relationship,3049,Many-to-many company-investor bridge
-investor_dimension.csv,One row per unique investor,1247,Investor master dimension
-country_reference_base.csv,One row per country,46,Base geographic reference
-data_quality_log.csv,One row per documented data-quality issue,7,Audit trail of corrections and decisions
