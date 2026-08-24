@@ -1,1 +1,0 @@
-CREATE DATABASE global_unicorn_intelligence;
