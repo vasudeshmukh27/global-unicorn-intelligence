@@ -494,49 +494,6 @@ Company age and time-to-unicorn show near-zero correlations with valuation, and 
 | Notebook | Jupyter |
 | Version Control | Git / GitHub |
 
----
-
-# 📁 Repository Structure
-
-```text
-global-unicorn-intelligence/
-│
-├── README.md
-│
-├── data/
-│   └── README.md
-│
-├── sql/
-│   ├── 01_schema.sql
-│   ├── 02_*.sql
-│   ├── 03_*.sql
-│   ├── 04_*.sql
-│   ├── 05_*.sql
-│   ├── 06_*.sql
-│   ├── 07_analytical_views.sql
-│   └── 08_tableau_views.sql
-│
-├── analysis/
-│   ├── statistical_analysis.ipynb
-│   └── regression_results/
-│
-├── tableau/
-│   └── Global_Unicorn_Intelligence.twbx
-│
-├── dashboards/
-│   ├── 01_executive_overview.png
-│   ├── 02_industry_market.png
-│   ├── 03_geographic_market.png
-│   ├── 04_investor_intelligence.png
-│   ├── 05_cohort_capital_efficiency.png
-│   └── 06_valuation_drivers.png
-│
-└── docs/
-    ├── data_dictionary.md
-    └── data_quality_log.md
-```
-
-> Update individual filenames to exactly match the files you commit.
 
 ---
 
