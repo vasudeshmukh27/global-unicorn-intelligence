@@ -1,0 +1,8 @@
+Issue_ID,Company,Column,Original_Value,Corrected_Value,Issue_Type,Action,Reason
+DQ-001,Yidian Zixun,Year Founded,2021,2013,Chronological inconsistency,Corrected,External source reconciliation confirmed 2013 founding.
+DQ-002,Kurly,Select Investors,DST Global listed twice,DST Global retained once,Duplicate investor within company,Deduplicated,Repeated investor entry identified during relationship-level validation.
+DQ-003,Skydio,Select Investors,Andreessen Horowitz listed twice,Andreessen Horowitz retained once,Duplicate investor within company,Deduplicated,Repeated investor entry identified during relationship-level validation.
+GEO-001,Singapore cohort,City,NULL,Singapore,Geographic standardization,Derived,Singapore is a sovereign city-state; missing city values were standardized to Singapore.
+GEO-002,Hong Kong cohort,City,NULL,Hong Kong,Geographic standardization,Derived,Missing city values were standardized to Hong Kong as the metropolitan/HKSAR geographic label.
+GEO-003,FTX,City,NULL,Nassau,Geographic enrichment,Externally verified,External source verification identified Nassau as the company's headquarters location.
+GEO-004,Promasidor Holdings,Continent,Asia,Africa,Geographic inconsistency,Corrected,South Africa is geographically located in Africa; the source continent assignment was inconsistent.

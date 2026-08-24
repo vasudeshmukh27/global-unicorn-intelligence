@@ -1,0 +1,3050 @@
+company_id,investor_id,company_name,investor_name
+1,970,Bytedance,Sequoia Capital China
+1,949,Bytedance,SIG Asia Investments
+1,995,Bytedance,Sina Weibo
+1,1014,Bytedance,SoftBank Group
+2,426,SpaceX,Founders Fund
+2,341,SpaceX,Draper Fisher Jurvetson
+2,927,SpaceX,Rothenberg Ventures
+3,1102,SHEIN,Tiger Global Management
+3,970,SHEIN,Sequoia Capital China
+3,981,SHEIN,Shunwei Capital Partners
+4,638,Stripe,Khosla Ventures
+4,692,Stripe,LowercaseCapital
+4,1234,Stripe,capitalG
+5,593,Klarna,Institutional Venture Partners
+5,969,Klarna,Sequoia Capital
+5,464,Klarna,General Atlantic
+6,970,Canva,Sequoia Capital China
+6,158,Canva,Blackbird Ventures
+6,715,Canva,Matrix Partners
+7,1102,Checkout.com,Tiger Global Management
+7,586,Checkout.com,Insight Partners
+7,310,Checkout.com,DST Global
+8,638,Instacart,Khosla Ventures
+8,644,Instacart,Kleiner Perkins Caufield & Byers
+8,276,Instacart,Collaborative Fund
+9,1102,JUUL Labs,Tiger Global Management
+10,80,Databricks,Andreessen Horowitz
+10,771,Databricks,New Enterprise Associates
+10,145,Databricks,Battery Ventures
+11,576,Revolut,Index Ventures
+11,310,Revolut,DST Global
+11,919,Revolut,Ribbit Capital
+12,1082,Epic Games,Tencent Holdings
+12,629,Epic Games,KKR
+12,1007,Epic Games,Smash Ventures
+13,969,FTX,Sequoia Capital
+13,1093,FTX,Thoma Bravo
+13,1017,FTX,Softbank
+14,1014,Fanatics,SoftBank Group
+14,80,Fanatics,Andreessen Horowitz
+14,1077,Fanatics,Temasek Holdings
+15,418,Chime,Forerunner Ventures
+15,296,Chime,Crosslink Capital
+15,540,Chime,Homebrew
+16,1082,BYJU's,Tencent Holdings
+16,679,BYJU's,Lightspeed India Partners
+16,971,BYJU's,Sequoia Capital India
+17,536,J&T Express,Hillhouse Capital Management
+17,183,J&T Express,Boyu Capital
+17,970,J&T Express,Sequoia Capital China
+18,446,Xiaohongshu,GGV Capital
+18,1229,Xiaohongshu,ZhenFund
+18,1081,Xiaohongshu,Tencent
+19,27,Miro,Accel
+19,67,Miro,AltaIR Capital
+19,1074,Miro,Technology Crossover Ventures
+20,1082,Yuanfudao,Tencent Holdings
+20,1189,Yuanfudao,Warbug Pincus
+20,562,Yuanfudao,IDG Capital
+21,1071,Rapyd,Target Global
+21,465,Rapyd,General Catalyst
+21,343,Rapyd,Durable Capital Partners
+22,149,Discord,Benchmark
+22,504,Discord,Greylock Partners
+22,1082,Discord,Tencent Holdings
+23,970,Genki Forest,Sequoia Capital China
+23,688,Genki Forest,Longfor Capitalm
+23,460,Genki Forest,Gaorong Capital
+24,27,goPuff,Accel
+24,1014,goPuff,SoftBank Group
+24,86,goPuff,Anthos Capital
+25,681,Blockchain.com,Lightspeed Venture Partners
+25,490,Blockchain.com,Google Ventures
+25,657,Blockchain.com,Lakestar
+26,771,Plaid,New Enterprise Associates
+26,1026,Plaid,Spar Capital
+26,576,Plaid,Index Ventures
+27,80,Devoted Health,Andreessen Horowitz
+27,384,Devoted Health,F-Prime Capital
+27,1155,Devoted Health,Venrock
+28,80,OpenSea,Andreessen Horowitz
+28,1092,OpenSea,Thirty Five Ventures
+28,1023,OpenSea,Sound Ventures
+29,465,Grammarly,General Catalyst
+29,593,Grammarly,Institutional Venture Partners
+29,187,Grammarly,Breyer Capital
+30,1180,Argo AI,Volkswagen Group
+30,417,Argo AI,Ford Autonomous Vehicles
+31,1152,Northvolt,Vattenfall
+31,1180,Northvolt,Volkswagen Group
+31,484,Northvolt,Goldman Sachs
+32,638,Faire,Khosla Ventures
+32,418,Faire,Forerunner Ventures
+32,969,Faire,Sequoia Capital
+33,212,Airtable,Caffeinated Capital
+33,207,Airtable,CRV
+33,423,Airtable,Founder Collective
+34,310,Brex,DST Global
+34,919,Brex,Ribbit Capital
+34,501,Brex,Greenoaks Capital Management
+35,1102,Getir,Tiger Global Management
+35,969,Getir,Sequoia Capital
+35,913,Getir,Revo Capital
+36,1167,Biosplice Therapeutics,Vickers Venture Partners
+36,566,Biosplice Therapeutics,IKEA GreenTech
+37,271,Bitmain,Coatue Management
+37,970,Bitmain,Sequoia Capital China
+37,562,Bitmain,IDG Capital
+38,771,GoodLeap,New Enterprise Associates
+38,115,GoodLeap,BDT Capital Partners
+38,319,GoodLeap,Davidson Kempner Capital Management
+39,629,Xingsheng Selected,KKR
+39,1082,Xingsheng Selected,Tencent Holdings
+39,970,Xingsheng Selected,Sequoia Capital China
+40,656,ZongMu Technology,LTW Capital
+40,663,ZongMu Technology,Legend Capital
+40,888,ZongMu Technology,Qualcomm Ventures
+41,329,Bolt,Didi Chuxing
+41,328,Bolt,Diamler
+41,1061,Bolt,TMT Investments
+42,28,Swiggy,Accel India
+42,934,Swiggy,SAIF Partners
+42,799,Swiggy,Norwest Venture Partners
+43,1082,Weilong Foods,Tencent Holdings
+43,536,Weilong Foods,Hillhouse Capital Management
+43,1224,Weilong Foods,Yunfeng Capital
+44,108,Global Switch,Aviation Industry Corporation of China
+44,378,Global Switch,Essence Financial
+44,616,Global Switch,Jiangsu Sha Steel Group
+45,34,Bolt,Activant Capital
+45,1116,Bolt,Tribe Capital
+45,464,Bolt,General Atlantic
+46,27,Celonis,Accel
+46,16,Celonis,83North
+47,970,Zuoyebang,Sequoia Capital China
+47,1214,Zuoyebang,Xiang He Capital
+47,446,Zuoyebang,GGV Capital
+48,562,Ripple,IDG Capital
+48,1159,Ripple,Venture51
+48,681,Ripple,Lightspeed Venture Partners
+49,1014,OYO Rooms,SoftBank Group
+49,971,OYO Rooms,Sequoia Capital India
+49,679,OYO Rooms,Lightspeed India Partners
+50,629,OutSystems,KKR
+50,349,OutSystems,ES Ventures
+50,794,OutSystems,North Bridge Growth Equity
+51,154,ServiceTitan,Bessemer Venture Partners
+51,560,ServiceTitan,ICONIQ Capital
+51,145,ServiceTitan,Battery Ventures
+52,306,Alchemy,DFJ Growth Fund
+52,271,Alchemy,Coatue Management
+52,38,Alchemy,Addition
+53,970,Chehaoduo,Sequoia Capital China
+53,454,Chehaoduo,GX Capital
+54,919,Digital Currency Group,Ribbit Capital
+54,1234,Digital Currency Group,capitalG
+54,1014,Digital Currency Group,SoftBank Group
+55,576,Figma,Index Ventures
+55,504,Figma,Greylock Partners
+55,644,Figma,Kleiner Perkins Caufield & Byers
+56,466,Gusto,General Catalyst Partners
+56,490,Gusto,Google Ventures
+56,644,Gusto,Kleiner Perkins Caufield & Byers
+57,736,Lalamove,MindWorks Ventures
+57,981,Lalamove,Shunwei Capital Partners
+57,1214,Lalamove,Xiang He Capital
+58,576,Notion Labs,Index Ventures
+58,335,Notion Labs,Draft Ventures
+58,397,Notion Labs,Felicis Ventures
+59,1217,reddit,Y Combinator
+59,969,reddit,Sequoia Capital
+59,271,reddit,Coatue Management
+60,307,Talkdesk,DJF
+60,957,Talkdesk,Salesforce Ventures
+60,1037,Talkdesk,Storm Ventures
+61,1142,Thrasio,Upper90
+61,923,Thrasio,RiverPark Ventures
+61,42,Thrasio,Advent International
+62,888,Dunamu,Qualcomm Ventures
+62,1206,Dunamu,Woori Investment
+62,523,Dunamu,Hanwha Investment & Securities
+63,939,Yanolja,SBI Investment Korea
+63,840,Yanolja,Partners Investment
+63,447,Yanolja,GIC
+64,970,Pony.ai,Sequoia Capital China
+64,562,Pony.ai,IDG Capital
+64,303,Pony.ai,DCM Ventures
+65,1014,Nuro,SoftBank Group
+65,504,Nuro,Greylock Partners
+65,460,Nuro,Gaorong Capital
+66,123,Snyk,BOLDstart Ventures
+66,490,Snyk,Google Ventures
+66,27,Snyk,Accel
+67,310,Kavak,DST Global
+67,1014,Kavak,SoftBank Group
+67,753,Kavak,Mountain Nazca
+68,904,N26,Redalpine Venture Partners
+68,351,N26,Earlybird Venture Capital
+68,1147,N26,Valar Ventures
+69,1045,Klaviyo,Summit Partners
+69,27,Klaviyo,Accel
+69,98,Klaviyo,Astral Capital
+70,790,Niantic,Nintendo
+70,488,Niantic,Google
+70,861,Niantic,Pokemon Company International
+70,1027,Niantic,Spark Capital
+71,80,Tanium,Andreessen Horowitz
+71,791,Tanium,Nor-Cal Invest
+71,1064,Tanium,TPG Growth
+72,631,Dream11,Kaalari Capital
+72,1082,Dream11,Tencent Holdings
+72,1035,Dream11,Steadview Capital
+73,29,DJI Innovations,Accel Partners
+73,969,DJI Innovations,Sequoia Capital
+74,681,Netskope,Lightspeed Venture Partners
+74,1010,Netskope,Social Capital
+74,27,Netskope,Accel
+75,971,Razorpay,Sequoia Capital India
+75,1102,Razorpay,Tiger Global Management
+75,717,Razorpay,Matrix Partners India
+76,1138,Dapper Labs,Union Square Ventures
+76,1155,Dapper Labs,Venrock
+76,80,Dapper Labs,Andreessen Horowitz
+77,1050,Lacework,Sutter Hill Ventures
+77,670,Lacework,Liberty Global Ventures
+77,271,Lacework,Coatue Management
+78,2,Tipalti,01 Advisors
+78,1227,Tipalti,Zeev Ventures
+78,507,Tipalti,Group 11
+79,27,Hopin,Accel
+79,797,Hopin,Northzone Ventures
+79,593,Hopin,Institutional Venture Partners
+80,1001,Caris Life Sciences,Sixth Street Partners
+80,824,Caris Life Sciences,OrbiMed Advisors
+80,533,Caris Life Sciences,Highland Capital Management
+81,301,Ramp,D1 Capital Partners
+81,1040,Ramp,Stripe
+81,271,Ramp,Coatue Management
+82,771,Tempus,New Enterprise Associates
+82,1052,Tempus,T. Rowe Associates
+82,675,Tempus,Lightbank
+83,1080,Fireblocks,Tenaya Capital
+83,271,Fireblocks,Coatue Management
+83,1041,Fireblocks,Stripes Group
+84,163,Flexport,Bloomberg Beta
+84,426,Flexport,Founders Fund
+84,409,Flexport,First Round Capital
+85,1054,National Stock Exchange of India,TA Associates
+85,1014,National Stock Exchange of India,SoftBank Group
+85,451,National Stock Exchange of India,GS Growth
+86,1102,Meicai,Tiger Global Management
+86,167,Meicai,Blue Lake Capital
+86,1229,Meicai,ZhenFund
+87,638,Impossible Foods,Khosla Ventures
+87,547,Impossible Foods,Horizons Ventures
+87,1077,Impossible Foods,Temasek Holdings
+88,1102,CRED,Tiger Global Management
+88,310,CRED,DST Global
+88,971,CRED,Sequoia Capital India
+89,784,Attentive,NextView Ventures
+89,373,Attentive,Eniac Ventures
+89,969,Attentive,Sequoia Capital
+90,29,Ola Cabs,Accel Partners
+90,1014,Ola Cabs,SoftBank Group
+90,969,Ola Cabs,Sequoia Capital
+91,581,Rippling,Initialized Capital
+91,1217,Rippling,Y Combinator
+91,644,Rippling,Kleiner Perkins Caufield & Byers
+92,728,Carta,Menlo Ventures
+92,1027,Carta,Spark Capital
+92,1138,Carta,Union Square Ventures
+93,154,Toss,Bessemer Venture Partners
+93,888,Toss,Qualcomm Ventures
+93,644,Toss,Kleiner Perkins Caufield & Byers
+94,970,Ziroom,Sequoia Capital China
+94,1190,Ziroom,Warburg Pincus
+94,465,Ziroom,General Catalyst
+95,27,Scale AI,Accel
+95,1217,Scale AI,Y Combinator
+95,576,Scale AI,Index Ventures
+96,799,Gong,Norwest Venture Partners
+96,783,Gong,Next World Capital
+96,1202,Gong,Wing Venture Capital
+97,80,TripActions,Andreessen Horowitz
+97,681,TripActions,Lightspeed Venture Partners
+97,1227,TripActions,Zeev Ventures
+98,1004,1Password,Slack Fund
+98,27,1Password,Accel
+98,1002,1Password,Skip Capital
+99,464,Automation Anywhere,General Atlantic
+99,484,Automation Anywhere,Goldman Sachs
+99,771,Automation Anywhere,New Enterprise Associates
+100,748,Gemini,Morgan Creek Digital
+100,714,Gemini,Marcy Venture Partners
+100,3,Gemini,10T Fund
+101,1091,ConsenSys,Third Point
+101,363,ConsenSys,Electric Capital
+101,275,ConsenSys,Coinbase Ventures
+102,581,Ro,Initialized Capital
+102,465,Ro,General Catalyst
+102,986,Ro,SignalFire
+103,143,Black Unicorn Factory,Barter Ventures
+104,55,Easyhome,Alibaba Group
+104,183,Easyhome,Boyu Capital
+104,179,Easyhome,Borui Capital
+105,1081,WeDoctor,Tencent
+105,749,WeDoctor,Morningside Group
+106,562,SVOLT,IDG Capital
+106,139,SVOLT,Bank Of China Group Investment
+106,942,SVOLT,SDIC CMC Investment Management
+107,310,Airwallex,DST Global
+107,970,Airwallex,Sequoia Capital China
+107,1082,Airwallex,Tencent Holdings
+108,80,Deel,Andreessen Horowitz
+108,1027,Deel,Spark Capital
+108,1217,Deel,Y Combinator
+109,930,Mambu,Runa Capital
+109,36,Mambu,Acton Capital Partners
+109,859,Mambu,Point Nine Capital
+110,1074,Mollie,Technology Crossover Ventures
+111,125,Doctolib,BPI France
+111,637,Doctolib,Kerala Ventures
+111,27,Doctolib,Accel
+112,715,FiveTran,Matrix Partners
+112,80,FiveTran,Andreessen Horowitz
+112,465,FiveTran,General Catalyst
+113,786,Postman,Nexus Venture Partners
+113,207,Postman,CRV
+113,586,Postman,Insight Partners
+114,45,Back Market,Aglae Ventures
+114,379,Back Market,Eurazeo
+114,314,Back Market,Daphni
+115,1096,Cityblock Health,Thrive Capital
+115,719,Cityblock Health,Maverick Ventures
+115,905,Cityblock Health,Redpoint Ventures
+116,771,DataRobot,New Enterprise Associates
+116,32,DataRobot,Accomplice
+116,557,DataRobot,IA Ventures
+117,475,Personio,Global Founders Capital
+117,798,Personio,Nortzone Ventures
+117,851,Personio,Picus Capital
+118,159,RELEX Solutions,Blackstone
+118,1074,RELEX Solutions,Technology Crossover Ventures
+118,1045,RELEX Solutions,Summit Partners
+119,1074,Vice Media,Technology Crossover Ventures
+119,18,Vice Media,A&E Television Networks
+120,145,Workato,Battery Ventures
+120,1037,Workato,Storm Ventures
+120,905,Workato,Redpoint Ventures
+121,1138,Upgrade,Union Square Ventures
+121,919,Upgrade,Ribbit Capital
+121,1146,Upgrade,VY Capital
+122,1081,Lianjia,Tencent
+122,127,Lianjia,Baidu
+122,549,Lianjia,Huasheng Capital
+123,101,Hinge Health,Atomico
+123,586,Hinge Health,Insight Partners
+123,271,Hinge Health,Coatue Management
+124,504,Lyra Health,Greylock Partners
+124,1155,Lyra Health,Venrock
+124,876,Lyra Health,Providence Ventures
+125,1096,Benchling,Thrive Capital
+125,149,Benchling,Benchmark
+125,729,Benchling,MenloVentures
+126,852,Better.com,Pine Brook
+126,75,Better.com,American Express Ventures
+126,644,Better.com,Kleiner Perkins Caufield & Byers
+127,157,iCapital Network,BlackRock
+127,159,iCapital Network,Blackstone
+127,1129,iCapital Network,UBS
+128,586,Wiz,Insight Partners
+128,969,Wiz,Sequoia Capital
+128,576,Wiz,Index Ventures
+129,393,DailyHunt,Falcon Edge Capital
+129,813,DailyHunt,Omidyar Network
+129,971,DailyHunt,Sequoia Capital India
+130,464,Howden Group Holdings,General Atlantic
+130,9,Howden Group Holdings,3i Group
+130,548,Howden Group Holdings,Huagai Capital
+131,1158,Meesho,Venture Highway
+131,971,Meesho,Sequoia Capital India
+131,874,Meesho,Prosus Ventures
+132,1075,Meizu Technology,Telling Telecommunication Holding Co.
+132,55,Meizu Technology,Alibaba Group
+133,828,CloudWalk Technology,Oriza Holdings
+133,510,CloudWalk Technology,Guangdong Technology Financial Group
+134,1191,Royole Corporation,Warmsun Holding
+134,563,Royole Corporation,IDG Capital Partners
+135,841,Monzo,Passion Capital
+135,1096,Monzo,Thrive Capital
+135,823,Monzo,Orange Digital Ventures
+136,1126,Socure,Two Sigma Ventures
+136,413,Socure,Flint Capital
+136,279,Socure,Commerce Ventures
+137,970,VIPKid,Sequoia Capital China
+137,1082,VIPKid,Tencent Holdings
+137,999,VIPKid,Sinovation Ventures
+138,27,Vinted,Accel
+138,586,Vinted,Insight Partners
+138,194,Vinted,Burda Principal Investments
+139,818,Lendable,Ontario Teachers' Pension Plan
+139,484,Lendable,Goldman Sachs
+140,196,UBTECH Robotics,CDH Investments
+140,486,UBTECH Robotics,Goldstone Investments
+140,886,UBTECH Robotics,Qiming Venture Partners
+141,80,Anduril,Andreessen Horowitz
+141,426,Anduril,Founders Fund
+141,916,Anduril,Revolution Ventures
+142,1217,Checkr,Y Combinator
+142,27,Checkr,Accel
+142,1053,Checkr,T. Rowe Price
+143,465,Color,General Catalyst
+143,1169,Color,Viking Global Investors
+143,1053,Color,T. Rowe Price
+144,72,Dataiku,Alven Capital
+144,410,Dataiku,FirstMark Capital
+144,1234,Dataiku,capitalG
+145,1094,BetterUp,Threshold Ventures
+145,681,BetterUp,Lightspeed Venture Partners
+145,296,BetterUp,Crosslink Capital
+146,292,Pleo,Creandum
+146,425,Pleo,Founders
+146,642,Pleo,Kinnevik
+147,426,Trade Republic,Founders Fund
+147,27,Trade Republic,Accel
+147,292,Trade Republic,Creandum
+148,248,Chipone,China Grand Prosperity Investment
+148,988,Chipone,Silk Road Huacheng
+148,827,Chipone,Oriza Equity Investment
+149,576,Collibra,Index Ventures
+149,145,Collibra,Battery Ventures
+149,560,Collibra,ICONIQ Capital
+150,310,Rappi,DST Global
+150,80,Rappi,Andreessen Horowitz
+150,969,Rappi,Sequoia Capital
+150,907,Rappi,Redpoint e.ventures
+151,1155,6Sense,Venrock
+151,145,6Sense,Battery Ventures
+151,586,6Sense,Insight Partners
+152,808,Cerebral,Oak HC/FT Partners
+152,92,Cerebral,Artis Ventures
+152,1197,Cerebral,WestCap Group
+153,634,Creditas,Kaszek Ventures
+153,73,Creditas,Amadeus Capital Partners
+153,894,Creditas,Quona Capital
+154,586,OneTrust,Insight Partners
+155,634,QuintoAndar,Kaszek Ventures
+155,464,QuintoAndar,General Atlantic
+155,1014,QuintoAndar,SoftBank Group
+156,293,C6 Bank,Credit Suisse
+157,490,Cockroach Labs,Google Ventures
+157,149,Cockroach Labs,Benchmark
+157,410,Cockroach Labs,FirstMark Capital
+158,217,Hopper,Capital One Growth Ventures
+158,265,Hopper,Citi Ventures
+158,807,Hopper,OMERS Ventures
+159,359,Icertis,Eight Roads Ventures
+159,502,Icertis,Greycroft
+159,573,Icertis,Ignition Partners
+160,586,Moon Active,Insight Partners
+160,79,Moon Active,Andalusian Capital Partners
+161,717,OfBusiness,Matrix Partners India
+161,393,OfBusiness,Falcon Edge Capital
+161,1014,OfBusiness,SoftBank Group
+162,1014,Ola Electric Mobility,SoftBank Group
+162,1102,Ola Electric Mobility,Tiger Global Management
+162,717,Ola Electric Mobility,Matrix Partners India
+163,971,Pine Labs,Sequoia Capital India
+163,1076,Pine Labs,Temasek
+163,843,Pine Labs,PayPal Ventures
+164,72,Qonto,Alven Capital
+164,1147,Qonto,Valar Ventures
+164,1082,Qonto,Tencent Holdings
+165,1185,SambaNova Systems,Walden International
+165,490,SambaNova Systems,Google Ventures
+165,595,SambaNova Systems,Intel Capital
+166,253,United Imaging Healthcare,China Life Insurance
+166,242,United Imaging Healthcare,China Development Bank Capital
+166,199,United Imaging Healthcare,CITIC Securities International
+167,128,WM Motor,Baidu Capital
+167,683,WM Motor,Linear Venture
+167,1081,WM Motor,Tencent
+168,27,ZEPZ,Accel
+168,1074,ZEPZ,Technology Crossover Ventures
+168,661,ZEPZ,LeapFrog Investments
+169,536,Abogen,Hillhouse Capital Management
+169,1014,Abogen,SoftBank Group
+169,886,Abogen,Qiming Venture Partners
+170,1014,Greensill,SoftBank Group
+170,464,Greensill,General Atlantic
+171,651,HyalRoute,Kuang-Chi
+172,771,Radiology Partners,New Enterprise Associates
+172,1034,Radiology Partners,Starr Investment Holdings
+173,420,Yello Mobile,Formation 8
+174,422,Turing,Foundation Capital
+174,433,Turing,Frontier Ventures
+174,67,Turing,AltaIR Capital
+175,262,Lenskart,Chiratae Ventures
+175,865,Lenskart,PremjiInvest
+175,1017,Lenskart,Softbank
+176,173,Kraken,Bnk To The Future
+176,1110,Kraken,Trammell Ventures
+176,938,Kraken,SBI Investment
+177,536,Horizon Robotics,Hillhouse Capital Management
+177,683,Horizon Robotics,Linear Venture
+177,750,Horizon Robotics,Morningside Venture Capital
+178,771,MoonPay,New Enterprise Associates
+178,271,MoonPay,Coatue Management
+178,1102,MoonPay,Tiger Global Management
+179,1197,Celsius Network,WestCap Group
+179,213,Celsius Network,Caisse de depot et placement du Quebec
+180,586,ChargeBee Technologies,Insight Partners
+180,1102,ChargeBee Technologies,Tiger Global Management
+180,27,ChargeBee Technologies,Accel
+181,1126,Coalition,Two Sigma Ventures
+181,413,Coalition,Flint Capital
+181,279,Coalition,Commerce Ventures
+182,465,Commure,General Catalyst
+182,516,Commure,HCA Healthcare
+183,715,Flock Safety,Matrix Partners
+183,581,Flock Safety,Initialized Capital
+183,1102,Flock Safety,Tiger Global Management
+184,644,Handshake,Kleiner Perkins Caufield & Byers
+184,681,Handshake,Lightspeed Venture Partners
+184,1123,Handshake,True Ventures
+185,703,Highspot,Madrona Venture Group
+185,976,Highspot,Shasta Ventures
+185,957,Highspot,Salesforce Ventures
+186,35,Indigo Ag,Activant Capital Group
+186,51,Indigo Ag,Alaska Permanent Fund
+186,130,Indigo Ag,Baillie Gifford & Co.
+187,360,Mirakl,Elaia Partners
+187,16,Mirakl,83North
+187,398,Mirakl,Felix Capital
+188,409,Rec Room,First Round Capital
+188,969,Rec Room,Sequoia Capital
+188,576,Rec Room,Index Ventures
+189,48,Tekion,Airbus Ventures
+189,576,Tekion,Index Ventures
+189,42,Tekion,Advent International
+190,347,Otto Bock HealthCare,EQT Partners
+191,725,Outreach,Mayfield Fund
+191,695,Outreach,M12
+191,1119,Outreach,Trinity Ventures
+192,102,WeRide,Atop Capital
+192,564,WeRide,IDInvest Partners
+192,886,WeRide,Qiming Venture Partners
+193,80,Applied Intuition,Andreessen Horowitz
+193,694,Applied Intuition,Lux Capital
+193,465,Applied Intuition,General Catalyst
+194,777,Course Hero,NewView Capital
+194,721,Course Hero,Maveron
+194,922,Course Hero,Ridge Ventures
+195,989,Relativity,Silver Lake
+195,560,Relativity,ICONIQ Capital
+196,784,Whoop,NextView Ventures
+196,872,Whoop,Promus Ventures
+196,1126,Whoop,Two Sigma Ventures
+197,681,Arctic Wolf Networks,Lightspeed Venture Partners
+197,905,Arctic Wolf Networks,Redpoint Ventures
+197,1169,Arctic Wolf Networks,Viking Global Investors
+198,1141,GOAT,Upfront Ventures
+198,1194,GOAT,Webb Investment Network
+198,301,GOAT,D1 Capital Partners
+199,888,Noom,Qualcomm Ventures
+199,958,Noom,Samsung Ventures
+199,989,Noom,Silver Lake
+200,154,Papaya Global,Bessemer Venture Partners
+200,586,Papaya Global,Insight Partners
+200,772,Papaya Global,New Era Ventures
+201,184,Redwood Materials,Breakthrough Energy Ventures
+201,219,Redwood Materials,Capricorn Investment Group
+201,1150,Redwood Materials,Valor Equity Partners
+202,578,ShareChat,India Quotient
+202,365,ShareChat,Elevation Capital
+202,681,ShareChat,Lightspeed Venture Partners
+203,149,Sorare,Benchmark
+203,27,Sorare,Accel
+203,1014,Sorare,SoftBank Group
+204,799,VAST Data,Norwest Venture Partners
+204,484,VAST Data,Goldman Sachs
+204,326,VAST Data,Dell Technologies Capital
+205,159,Articulate,Blackstone
+205,561,Articulate,ICONIQ Growth
+205,464,Articulate,General Atlantic
+206,223,Dutchie,Casa Verde Capital
+206,506,Dutchie,Gron Ventures
+206,1095,Dutchie,Thrity Five Ventures
+207,1102,FalconX,Tiger Global Management
+207,75,FalconX,American Express Ventures
+207,111,FalconX,B Capital Group
+208,464,Guild Education,General Atlantic
+208,159,Guild Education,Blackstone
+208,561,Guild Education,ICONIQ Growth
+209,38,Chainalysis,Addition
+209,150,Chainalysis,Benhcmark
+209,27,Chainalysis,Accel
+210,80,dbt Labs,Andreessen Horowitz
+210,78,dbt Labs,Amplify Partners
+210,969,dbt Labs,Sequoia Capital
+211,1175,Globalization Partners,Vista Equity Partners
+211,1201,Globalization Partners,Wincove
+211,1058,Globalization Partners,TDR Capital
+212,771,Intarcia Therapeutics,New Enterprise Associates
+212,775,Intarcia Therapeutics,New Leaf Venture Partners
+212,233,Intarcia Therapeutics,Charter Venture Capital
+213,856,Relativity Space,Playground Global
+213,176,Relativity Space,Bond
+213,1116,Relativity Space,Tribe Capital
+214,490,StockX,Google Ventures
+214,145,StockX,Battery Ventures
+214,310,StockX,DST Global
+215,681,ThoughtSpot,Lightspeed Venture Partners
+215,638,ThoughtSpot,Khosla Ventures
+215,469,ThoughtSpot,Geodesic Capital
+216,969,SSENSE,Sequoia Capital
+217,1029,BitPanda,Speedinvest
+217,1147,BitPanda,Valar Ventures
+217,1139,BitPanda,Uniqa Ventures
+218,1155,Dataminr,Venrock
+218,593,Dataminr,Institutional Venture Partners
+218,484,Dataminr,Goldman Sachs
+219,487,Weee!,Goodwater Capital
+219,1242,Weee!,iFly
+219,1213,Weee!,XVC Venture Capital
+220,249,Medlinker,China Health Industry Investment Fund
+220,260,Medlinker,China Renaissance
+220,1232,Medlinker,and Sequoia Capital China
+221,517,Hozon Auto,HD Capital
+221,885,Hozon Auto,Qihoo 360 Technology
+221,246,Hozon Auto,China Fortune Land Development
+222,402,Aurora Solar,Fifth Wall Ventures
+222,371,Aurora Solar,Energize Ventures
+222,560,Aurora Solar,ICONIQ Capital
+223,771,Branch,New Enterprise Associates
+223,844,Branch,Pear
+223,288,Branch,Cowboy Ventures
+224,27,BrowserStack,Accel
+224,586,BrowserStack,Insight Partners
+224,177,BrowserStack,Bond Capital
+225,149,Cerebras Systems,Benchmark
+225,422,Cerebras Systems,Foundation Capital
+225,969,Cerebras Systems,Sequoia Capital
+226,471,ClickUp,Georgian Partners
+226,290,ClickUp,Craft Ventures
+227,80,Clubhouse,Andreessen Horowitz
+227,1065,Clubhouse,TQ Ventures
+228,157,Farmers Business Network,BlackRock
+228,645,Farmers Business Network,Kleiner Perkins Caulfield & Byers
+228,490,Farmers Business Network,Google Ventures
+229,771,Houzz,New Enterprise Associates
+229,969,Houzz,Sequoia Capital
+229,278,Houzz,Comcast Ventures
+230,81,MEGVII,Ant Financial Services Group
+230,932,MEGVII,Russia-China Investment Fund
+230,428,MEGVII,Foxconn Technology Company
+231,27,Melio,Accel
+231,52,Melio,Aleph
+231,75,Melio,American Express Ventures
+232,1227,Next Insurance,Zeev Ventures
+232,919,Next Insurance,Ribbit Capital
+232,1060,Next Insurance,TLV Partners
+233,342,Olive,Drive Capital
+233,465,Olive,General Catalyst
+233,93,Olive,Ascension Ventures
+234,576,Patreon,Index Ventures
+234,1096,Patreon,Thrive Capital
+234,207,Patreon,CRV
+235,336,PointClickCare,Dragoneer Investment Group
+235,531,PointClickCare,Hellman & Friedman
+235,609,PointClickCare,JMI Equity
+236,504,Rubrik,Greylock Partners
+236,681,Rubrik,Lightspeed Venture Partners
+236,638,Rubrik,Khosla Ventures
+237,1014,Vuori,SoftBank Group
+237,799,Vuori,Norwest Venture Partners
+238,27,Webflow,Accel
+238,992,Webflow,Silversmith Capital Partners
+238,1234,Webflow,capitalG
+239,80,Yuga Labs,Andreessen Horowitz
+239,1096,Yuga Labs,Thrive Capital
+239,1023,Yuga Labs,Sound Ventures
+240,969,Zapier,Sequoia Capital
+240,154,Zapier,Bessemer Venture Partners
+240,1094,Zapier,Threshold Ventures
+241,56,Dadi Cinema,Alibaba Pictures Group
+242,970,Kurly,Sequoia Capital China
+242,310,Kurly,DST Global
+243,621,Moglix,Jungle Ventures
+243,27,Moglix,Accel
+243,1158,Moglix,Venture Highway
+244,638,OpenAI,Khosla Ventures
+245,1102,Upstox,Tiger Global Management
+245,633,Upstox,Kalaari Capital
+246,918,Vista Global,Rhone Capital
+247,970,Yixia,Sequoia Capital China
+247,995,Yixia,Sina Weibo
+247,644,Yixia,Kleiner Perkins Caufield & Byers
+247,905,Yixia,Redpoint Ventures
+248,587,Automattic,Insight Venture Partners
+248,691,Automattic,Lowercase Capital
+248,862,Automattic,Polaris Partners
+249,267,OakNorth Bank,Clermont Group
+249,277,OakNorth Bank,Coltrane Asset Management
+249,1107,OakNorth Bank,Toscafund Asset Management
+250,320,Worldcoin,Day One Ventures
+250,275,Worldcoin,Coinbase Ventures
+250,80,Worldcoin,Andreessen Horowitz
+251,353,Hive Box,Eastern Bell Capital
+251,948,Hive Box,SF Holding Co
+251,953,Hive Box,STO Express
+252,546,Trax,Hopu Investment Management
+252,183,Trax,Boyu Capital
+252,302,Trax,DC Thomson Ventures
+253,1217,MessageBird,Y Combinator
+253,101,MessageBird,Atomico
+253,27,MessageBird,Accel
+254,1014,Cohesity,SoftBank Group
+254,969,Cohesity,Sequoia Capital
+254,1202,Cohesity,Wing Venture Capital
+255,1014,Cybereason,SoftBank Group
+255,207,Cybereason,CRV
+255,1027,Cybereason,Spark Capital
+256,1041,A24 Films,Stripes Group
+256,770,A24 Films,Neuberger Berman
+257,484,Acronis,Goldman Sachs
+257,1154,Acronis,VebVentures
+257,586,Acronis,Insight Partners
+258,1190,Aura,Warburg Pincus
+258,465,Aura,General Catalyst
+259,386,BYTON,FAW Group
+259,1082,BYTON,Tencent Holdings
+259,1125,BYTON,Tus Holdings
+260,94,Cato Networks,Aspect Ventures
+260,996,Cato Networks,SingTel Innov8
+260,504,Cato Networks,Greylock Partners
+261,392,Digit Insurance,Fairfax Financial Holdings
+261,20,Digit Insurance,A91 Partners
+261,1068,Digit Insurance,TVS Capital
+262,502,Fetch Rewards,Greycroft
+262,686,Fetch Rewards,Loeb.NYC
+262,310,Fetch Rewards,DST Global
+263,1102,Games24x7,Tiger Global Management
+263,1087,Games24x7,The Raine Group
+263,708,Games24x7,Malabar Investments
+264,308,GoStudent,DN Capital
+264,662,GoStudent,Left Lane Capital
+264,271,GoStudent,Coatue Management
+265,391,Immutable,Fabric Ventures
+265,47,Immutable,AirTree Ventures
+265,1076,Immutable,Temasek
+266,27,Infra.Market,Accel
+266,1102,Infra.Market,Tiger Global Management
+266,786,Infra.Market,Nexus Venture Partners
+267,272,Side,Coatue Managemeny
+267,1119,Side,Trinity Ventures
+267,715,Side,Matrix Partners
+268,1050,SiFive,Sutter Hill Ventures
+268,830,SiFive,Osage University Partners
+268,1027,SiFive,Spark Capital
+269,1085,Somatus,The Blue Venture Fund
+269,412,Somatus,Flare Capital Partners
+269,689,Somatus,Longitude Capital
+270,27,Sysdig,Accel
+270,135,Sysdig,Bain Capital Ventures
+270,586,Sysdig,Insight Partners
+271,262,Uniphore,Chiratae Ventures
+271,712,Uniphore,March Capital Partners
+271,766,Uniphore,National Grid Partners
+272,1190,Varo Bank,Warburg Pincus
+272,1088,Varo Bank,The Rise Fund
+272,524,Varo Bank,HarbourVest Partners
+273,207,Vercel,CRV
+273,27,Vercel,Accel
+273,490,Vercel,Google Ventures
+274,418,Oura,Forerunner Ventures
+274,673,Oura,Lifeline Ventures
+274,700,Oura,MSD Capital
+275,172,Unacademy,Blume Ventures
+275,786,Unacademy,Nexus Venture Partners
+275,971,Unacademy,Sequoia Capital India
+276,1165,Axonius,Vertex Ventures Israel
+276,154,Axonius,Bessemer Venture Partners
+276,367,Axonius,Emerge
+277,969,Clari,Sequoia Capital
+277,135,Clari,Bain Capital Ventures
+277,1239,Clari,enaya Capital
+278,464,ManoMano,General Atlantic
+278,855,ManoMano,Piton Capital
+278,839,ManoMano,Partech Partners
+279,284,Pendo,Contour Venture Partners
+279,145,Pendo,Battery Ventures
+279,286,Pendo,Core Capital Partners
+280,586,Plume,Insight Partners
+280,612,Plume,Jackson Square Ventures
+280,671,Plume,Liberty Gloval Ventures
+281,427,JumpCloud,Foundry Group
+281,464,JumpCloud,General Atlantic
+281,157,JumpCloud,BlackRock
+282,368,Project44,Emergence Capital Partners
+282,17,Project44,8VC
+282,236,Project44,Chicago Ventures
+283,905,Sourcegraph,Redpoint Ventures
+283,481,Sourcegraph,Goldcrest Capital
+283,586,Sourcegraph,Insight Partners
+284,586,OwnBackup,Insight Partners
+284,957,OwnBackup,Salesforce Ventures
+284,1163,OwnBackup,Vertex Ventures
+285,576,Starburst,Index Ventures
+285,271,Starburst,Coatue Management
+285,80,Starburst,Andreessen Horowitz
+286,243,Youxia Motors,China Environmental Protection Industry
+286,247,Youxia Motors,China Fortune Ocean
+287,971,Zetwerk,Sequoia Capital India
+287,632,Zetwerk,Kae Capital
+287,27,Zetwerk,Accel
+288,746,Cars24,Moore Strategic Ventures
+288,310,Cars24,DST Global
+288,971,Cars24,Sequoia Capital India
+289,969,Ethos,Sequoia Capital
+289,490,Ethos,Google Ventures
+289,27,Ethos,Accel
+290,80,Komodo Health,Andreessen Horowitz
+290,557,Komodo Health,IA Ventures
+290,397,Komodo Health,Felicis Ventures
+291,485,Nextiva,Goldman Sachs Asset Management
+292,629,o9 Solutions,KKR
+293,502,Scopely,Greycroft
+293,959,Scopely,Sands Capital
+293,915,Scopely,Revolution Growth
+294,154,Sila Nanotechnologies,Bessemer Venture Partners
+294,1050,Sila Nanotechnologies,Sutter Hill Ventures
+294,715,Sila Nanotechnologies,Matrix Partners
+295,16,Via,83North
+295,923,Via,RiverPark Ventures
+295,854,Via,Pitango Venture Capital
+296,464,Transmit Security,General Atlantic
+296,586,Transmit Security,Insight Partners
+296,1170,Transmit Security,Vintage Investment Partners
+297,123,BlockDaemon,BOLDstart Ventures
+297,668,BlockDaemon,Lerer Hippeau
+297,636,BlockDaemon,Kenetic Capital
+298,504,Convoy,Greylock Partners
+298,1234,Convoy,capitalG
+298,1217,Convoy,Y Combinator
+299,707,Dream Games,Makers Fund
+299,576,Dream Games,Index Ventures
+299,585,Dream Games,Inova Ventures Participacees
+300,317,Illumio,Data Collective
+300,420,Illumio,Formation 8
+300,466,Illumio,General Catalyst Partners
+301,593,MasterClass,Institutional Venture Partners
+301,771,MasterClass,New Enterprise Associates
+301,614,MasterClass,Javelin Venture Partners
+302,326,Graphcore,Dell Technologies Capital
+302,854,Graphcore,Pitango Venture Capital
+302,73,Graphcore,Amadeus Capital Partners
+303,91,ApplyBoard,Artiman Ventures
+303,857,ApplyBoard,Plug and Play Ventures
+303,86,ApplyBoard,Anthos Capital
+304,22,Blockstream,AME Cloud Ventures
+304,436,Blockstream,Future Perfect Ventures
+304,162,Blockstream,Blockchain Capital
+305,1096,Cedar,Thrive Capital
+305,426,Cedar,Founders Fund
+305,274,Cedar,Cocnord Health Partners
+306,535,ContentSquare,Highland Europe
+306,379,ContentSquare,Eurazeo
+306,215,ContentSquare,Canaan Partners
+307,971,Eruditus Executive Education,Sequoia Capital India
+307,1017,Eruditus Executive Education,Softbank
+307,153,Eruditus Executive Education,Bertelsmann India Investments
+308,695,Innovaccer,M12
+308,1196,Innovaccer,WestBridge Capital
+308,681,Innovaccer,Lightspeed Venture Partners
+309,27,Ironclad,Accel
+309,969,Ironclad,Sequoia Capital
+309,1217,Ironclad,Y Combinator
+310,1096,Skims,Thrive Capital
+310,59,Skims,Alliance Consumer Growth
+310,574,Skims,Imaginary Ventures
+311,1101,Thumbtack,Tiger Global
+311,969,Thumbtack,Sequoia Capital
+311,489,Thumbtack,Google Capital
+312,969,Zipline,Sequoia Capital
+312,130,Zipline,Baillie Gifford & Co.
+312,490,Zipline,Google Ventures
+313,586,BharatPe,Insight Partners
+313,971,BharatPe,Sequoia Capital India
+313,117,BharatPe,BEENEXT
+314,860,DriveWealth,Point72 Ventures
+314,928,DriveWealth,Route 66 Ventures
+314,27,DriveWealth,Accel
+315,755,Flink Food,Mubadala Capital
+315,176,Flink Food,Bond
+315,874,Flink Food,Prosus Ventures
+316,856,PsiQuantum,Playground Global
+316,695,PsiQuantum,M12
+316,157,PsiQuantum,BlackRock
+317,336,SpotOn,Dragoneer Investment Group
+317,310,SpotOn,DST Global
+317,431,SpotOn,Franklin Templeton
+318,271,Gorillas,Coatue Management
+318,100,Gorillas,Atlantic Food Labs
+318,310,Gorillas,DST Global
+319,1049,HighRadius,Susquehanna Growth Equity
+319,265,HighRadius,Citi Ventures
+319,560,HighRadius,ICONIQ Capital
+320,742,Loft,Monashees+
+320,80,Loft,Andreessen Horowitz
+320,879,Loft,QED Investors
+321,634,Nuvemshop,Kaszek Ventures
+321,888,Nuvemshop,Qualcomm Ventures
+321,27,Nuvemshop,Accel
+322,310,Udaan,DST Global
+322,681,Udaan,Lightspeed Venture Partners
+322,735,Udaan,Microsoft ScaleUp
+323,426,Workrise,Founders Fund
+323,890,Workrise,Quantum Energy Partners
+323,146,Workrise,Bedrock Capital
+324,992,ActiveCampaign,Silversmith Capital Partners
+324,1049,ActiveCampaign,Susquehanna Growth Equity
+324,1102,ActiveCampaign,Tiger Global Management
+325,560,Age of Learning,ICONIQ Capital
+326,1102,Amber Group,Tiger Global Management
+326,1100,Amber Group,Tiger Brokers
+326,303,Amber Group,DCM Ventures
+327,80,Anchorage Digital,Andreessen Horowitz
+327,162,Anchorage Digital,Blockchain Capital
+327,694,Anchorage Digital,Lux Capital
+328,283,BlockFi,ConsenSys Ventures
+328,1147,BlockFi,Valar Ventures
+328,835,BlockFi,PUC
+329,560,Calendly,ICONIQ Capital
+329,819,Calendly,OpenView Venture Partners
+330,191,Carbon Health,Brookfield Asset Management
+330,159,Carbon Health,Blackstone
+330,317,Carbon Health,Data Collective
+331,465,Circle,General Catalyst
+331,330,Circle,Digital Currency Group
+331,27,Circle,Accel
+332,214,CMR Surgical,Cambridge Innovation Capital
+332,655,CMR Surgical,LGT Capital Partners
+332,377,CMR Surgical,Escala Capital
+333,136,Contentful,Balderton Capital
+333,465,Contentful,General Catalyst
+333,1102,Contentful,Tiger Global Management
+334,145,Cross River Bank,Battery Ventures
+334,80,Cross River Bank,Andreessen Horowitz
+334,919,Cross River Bank,Ribbit Capital
+335,1103,Delhivery,Times Internet
+335,786,Delhivery,Nexus Venture Partners
+335,1014,Delhivery,SoftBank Group
+336,539,FlixBus,Holtzbrinck Ventures
+336,1140,FlixBus,Unternehmertum Venture Capital
+336,464,FlixBus,General Atlantic
+337,500,Flutterwave,Green Visor Capital
+337,206,Flutterwave,CRE Venture Capital
+337,502,Flutterwave,Greycroft
+338,972,Forter,Sequoia Capital Israel
+338,961,Forter,Scale Venture Partners
+338,279,Forter,Commerce Ventures
+339,681,Grafana Labs,Lightspeed Venture Partners
+339,659,Grafana Labs,Lead Edge Capital
+339,271,Grafana Labs,Coatue Management
+340,1102,Groww,Tiger Global Management
+340,971,Groww,Sequoia Capital India
+340,919,Groww,Ribbit Capital
+341,271,Inxeption,Coatue Management
+341,119,Inxeption,BMO Capital
+341,963,Inxeption,Schonfeld Strategic Advisors
+342,716,KK Group,Matrix Partners China
+342,188,KK Group,Bright Venture Capita
+342,978,KK Group,Shenzhen Capital Group
+343,638,Lattice,Khosla Ventures
+343,1096,Lattice,Thrive Capital
+343,1217,Lattice,Y Combinator
+344,1133,LaunchDarkly,Uncork Capital
+344,1094,LaunchDarkly,Threshold Ventures
+344,163,LaunchDarkly,Bloomberg Beta
+345,1028,Lucid,Spectrum Equity
+345,560,Lucid,ICONIQ Capital
+345,495,Lucid,Grayhawk Capital
+346,1136,Outschool,Uniion Square Ventures
+346,1102,Outschool,Tiger Global Management
+346,680,Outschool,Lightspeed Venture Capital
+347,27,Podium,Accel
+347,1045,Podium,Summit Partners
+347,490,Podium,Google Ventures
+348,576,Remote,Index Ventures
+348,969,Remote,Sequoia Capital
+348,465,Remote,General Catalyst
+349,612,Seismic,Jackson Square Ventures
+349,464,Seismic,General Atlantic
+349,681,Seismic,Lightspeed Venture Partners
+350,391,Sky Mavis,Fabric Ventures
+350,12,Sky Mavis,500 Global
+350,1033,Sky Mavis,Standard Crypto
+351,751,SouChe Holdings,Morningside Ventures
+351,1190,SouChe Holdings,Warburg Pincus
+351,294,SouChe Holdings,CreditEase Fintech Investment Fund
+352,1102,TradingView,Tiger Global Management
+352,586,TradingView,Insight Partners
+352,620,TradingView,Jump Capital
+353,475,Traveloka,Global Founders Capital
+353,352,Traveloka,East Ventures
+353,383,Traveloka,Expedia Inc.
+354,957,wefox,Salesforce Ventures
+354,967,wefox,Seedcamp
+354,807,wefox,OMERS Ventures
+355,149,Wildlife Studios,Benchmark
+355,154,Wildlife Studios,Bessemer Venture Partners
+356,1145,1047 Games,VGames
+356,657,1047 Games,Lakestar
+356,456,1047 Games,Galaxy Interactive
+357,514,Baiwang,Guozhong Venture Capital Management
+357,978,Baiwang,Shenzhen Capital Group
+357,825,Baiwang,Oriental Fortune Capital
+358,321,Boba,DeFi Technologies
+358,555,Boba,Hypersphere Ventures
+358,696,Boba,M13
+359,812,Bought By Many,Octopus Ventures
+359,758,Bought By Many,Munich Re Ventures
+359,280,Bought By Many,CommerzVentures
+360,1014,Cambridge Mobile Telematics,SoftBank Group
+361,55,Carzone,Alibaba Group
+361,270,Carzone,Co-Stone Venture Capital
+361,193,Carzone,Buhuo Venture Capital
+362,1086,CFGI,The Carlyle Group
+362,209,CFGI,CVC Capital Partners
+363,981,Cgtz,Shunwei Capital Partners
+363,255,Cgtz,China Media Group
+363,511,Cgtz,Guangzhou Huiyin Aofeng Equity Investment Fund
+364,1124,Changingedu,Trustbridge Partners
+364,562,Changingedu,IDG Capital
+364,970,Changingedu,Sequoia Capital China
+365,626,eDaili,K2VC
+365,678,eDaili,Lightspeed China Partners
+365,1003,eDaili,Sky9 Capital
+366,106,ENOVATE,Automobile Industry Guidance Fund
+367,1124,Fenbi Education,Trustbridge Partners
+367,545,Fenbi Education,Hony Capital
+367,562,Fenbi Education,IDG Capital
+368,678,Hesai Tech,Lightspeed China Partners
+368,129,Hesai Tech,Baidu Ventures
+368,886,Hesai Tech,Qiming Venture Partners
+369,653,Il Makiage,L Catterton
+369,431,Il Makiage,Franklin Templeton
+369,408,Il Makiage,First Light Capital Group
+370,230,Iluvatar CoreX,Centurium Capital
+370,228,Iluvatar CoreX,Cedarlake Capital
+370,1135,Iluvatar CoreX,Unicom Innovation Venture Capital
+371,182,Jusfoun Big Data,Boxin Capital
+371,311,Jusfoun Big Data,DT Capital Partners
+371,562,Jusfoun Big Data,IDG Capital
+372,808,Pagaya,Oak HC/FT Partners
+372,444,Pagaya,GF Investments
+372,527,Pagaya,Harvey Golub Family Office
+373,580,PolicyBazaar,Info Edge
+373,1018,PolicyBazaar,Softbank Capital
+374,565,Promasidor Holdings,IFC
+374,49,Promasidor Holdings,Ajinomoto
+375,970,Tubatu.com,Sequoia Capital China
+375,716,Tubatu.com,Matrix Partners China
+375,14,Tubatu.com,58.com
+376,240,Ximalaya FM,China Creation Ventures
+376,983,Ximalaya FM,Sierra Ventures
+376,1216,Ximalaya FM,Xingwang Investment Management
+377,970,HEYTEA,Sequoia Capital China
+377,1083,HEYTEA,Tencent Investment
+377,112,HEYTEA,BA Capital
+378,204,BGL Group,CPP Investment Board
+379,154,Claroty,Bessemer Venture Partners
+379,747,Claroty,MoreVC
+379,1072,Claroty,Team8
+380,80,Improbable,Andreessen Horowitz
+380,1014,Improbable,SoftBank Group
+380,1077,Improbable,Temasek Holdings
+381,644,InMobi,Kleiner Perkins Caufield & Byers
+381,1019,InMobi,Softbank Corp.
+381,980,InMobi,Sherpalo Ventures
+382,538,MindMaze,Hinduja Group
+383,111,Ninja Van,B Capital Group
+383,743,Ninja Van,Monk's Hill Ventures
+383,344,Ninja Van,Dynamic Parcel Distribution
+384,427,Pantheon Systems,Foundry Group
+384,961,Pantheon Systems,Scale Venture Partners
+384,1014,Pantheon Systems,SoftBank Group
+385,235,SellerX,Cherry Ventures
+385,398,SellerX,Felix Capital
+385,16,SellerX,83North
+386,737,AppDirect,Mithril
+386,1243,AppDirect,iNovia Capital
+386,427,AppDirect,Foundry Group
+387,1066,BrewDog,TSG Consumer Partners
+387,297,BrewDog,Crowdcube
+388,1082,Enflame,Tencent Holdings
+388,327,Enflame,Delta Capital
+388,906,Enflame,Redpoint Ventures China
+389,802,Tradeshift,Notion Capital
+389,962,Tradeshift,Scentan Ventures
+389,643,Tradeshift,Kite Ventures
+390,168,HeartFlow,BlueCross BlueShield Venture Partners
+390,1132,HeartFlow,US Venture Partners
+391,496,Extend,GreatPoint Ventures
+391,732,Extend,Meritech Capital Partners
+391,843,Extend,PayPal Ventures
+392,27,Airbyte,Accel
+392,149,Airbyte,Benchmark
+392,955,Airbyte,SV Angel
+393,1027,Andela,Spark Capital
+393,490,Andela,Google Ventures
+393,206,Andela,CRE Venture Capital
+394,82,Ascend Money,Ant Group
+394,232,Ascend Money,Charoen Pokphand Group
+394,180,Ascend Money,Bow Wave Capital
+395,969,Athelas,Sequoia Capital
+395,465,Athelas,General Catalyst
+395,550,Athelas,Human Capital
+396,804,Built,Nyca Partners
+396,576,Built,Index Ventures
+396,1074,Built,Technology Crossover Ventures
+397,586,candy.com,Insight Partners
+397,1014,candy.com,SoftBank Group
+397,282,candy.com,Connect Ventures
+398,1074,Cognite,Technology Crossover Ventures
+398,27,Cognite,Accel
+398,50,Cognite,Aker
+399,32,CoinList,Accomplice
+399,863,CoinList,Polychain Capital
+399,483,CoinList,GoldenTree Asset Management
+400,771,Collective Health,New Enterprise Associates
+400,426,Collective Health,Founders Fund
+400,490,Collective Health,Google Ventures
+401,397,Culture Amp,Felicis Ventures
+401,576,Culture Amp,Index Ventures
+401,158,Culture Amp,Blackbird Ventures
+402,586,Devo,Insight Partners
+402,639,Devo,Kibo Ventures
+402,154,Devo,Bessemer Venture Partners
+403,633,ElasticRun,Kalaari Capital
+403,799,ElasticRun,Norwest Venture Partners
+403,874,ElasticRun,Prosus Ventures
+404,1179,Gett,Volkswagen
+404,31,Gett,Access Industries
+404,1181,Gett,Vostok New Ventures
+405,744,ID.me,Moonshots Capital
+405,181,ID.me,BoxGroup
+405,164,ID.me,Blu Venture Investors
+406,905,impact.com,Redpoint Ventures
+406,875,impact.com,Providence Equity Partners
+406,992,impact.com,Silversmith Capital Partners
+407,330,Ledger,Digital Currency Group
+407,339,Ledger,Draper Esprit
+407,648,Ledger,Korelya Capital
+408,834,Lusha,PSG
+408,570,Lusha,ION Crossover Partners
+409,961,Matillion,Scale Venture Partners
+409,960,Matillion,Sapphire Ventures
+409,145,Matillion,Battery Ventures
+410,1008,MOLOCO,Smilegate Investment
+410,309,MOLOCO,DSC Investments
+410,630,MOLOCO,KTB Ventures
+411,969,Mu Sigma,Sequoia Capital
+411,464,Mu Sigma,General Atlantic
+412,77,Next Silicon,Amiti Ventures
+412,856,Next Silicon,Playground Global
+412,52,Next Silicon,Aleph
+413,634,NotCo,Kaszek Ventures
+413,952,NotCo,SOSV
+413,1102,NotCo,Tiger Global Management
+414,907,Olist,Redpoint e.ventures
+414,1149,Olist,Valor Capital Group
+414,1015,Olist,SoftBank Latin America Fund
+415,475,Pacaso,Global Founders Capital
+415,977,Pacaso,Shea Ventures
+415,502,Pacaso,Greycroft
+416,189,Paradox,Brighton Park Capital
+416,165,Paradox,Blue Cloud Ventures
+416,1208,Paradox,Workday Ventures
+417,271,Persona,Coatue Management
+417,576,Persona,Index Ventures
+417,426,Persona,Founders Fund
+418,725,SmartRecruiters,Mayfield Fund
+418,586,SmartRecruiters,Insight Partners
+418,910,SmartRecruiters,Rembrandt Venture Partners
+419,969,Snapdocs,Sequoia Capital
+419,1217,Snapdocs,Y Combinator
+419,384,Snapdocs,F-Prime Capital
+420,403,Solugen,Fifty Years Fund
+420,908,Solugen,Refactor Capital
+420,1076,Solugen,Temasek
+421,958,StoreDot,Samsung Ventures
+421,997,StoreDot,SingulariTeam
+421,124,StoreDot,BP Ventures
+422,612,Strava,Jackson Square Ventures
+422,704,Strava,Madrone Capital Partners
+422,969,Strava,Sequoia Capital
+423,78,Temporal,Amplify Partners
+423,38,Temporal,Addition
+423,703,Temporal,Madrona Venture Group
+424,446,TuJia,GGV Capital
+424,883,TuJia,QiMing Venture Partnersl
+425,929,Uplight,Rubicon Technology Partners
+425,722,Uplight,Max Ventures
+425,575,Uplight,Inclusive Capital Partners
+426,465,Veho,General Catalyst
+426,826,Veho,Origin Ventures
+426,416,Veho,Fontinalis Partners
+427,27,Veriff,Accel
+427,593,Veriff,Institutional Venture Partners
+427,1102,Veriff,Tiger Global Management
+428,1217,Whatnot,Y Combinator
+428,80,Whatnot,Andreessen Horowitz
+428,1204,Whatnot,Wonder Ventures
+429,799,Zenoti,Norwest Venture Partners
+429,27,Zenoti,Accel
+429,1102,Zenoti,Tiger Global Management
+430,1012,Zeta,Sodexo Ventures
+430,1014,Zeta,SoftBank Group
+431,644,Loom,Kleiner Perkins Caufield & Byers
+431,969,Loom,Sequoia Capital
+431,465,Loom,General Catalyst
+432,971,Mobile Premier League,Sequoia Capital India
+432,899,Mobile Premier League,RTP Global
+432,479,Mobile Premier League,Go-Ventures
+433,1022,Uala,Soros Fund Management
+433,919,Uala,Ribbit Capital
+433,742,Uala,Monashees+
+434,970,Wenheyou,Sequoia Capital China
+434,1190,Wenheyou,Warburg Pincus
+434,562,Wenheyou,IDG Capital
+435,981,Star Charge,Shunwei Capital Partners
+435,255,Star Charge,China Media Group
+435,511,Star Charge,Guangzhou Huiyin Aofeng Equity Investment Fund
+436,1053,ABL Space Systems,T. Rowe Price
+436,685,ABL Space Systems,Lockheed Martin Ventures
+436,400,ABL Space Systems,Fidelity Investment
+437,440,Afiniti,GAM Holding
+438,712,ASAPP,March Capital Partners
+438,518,ASAPP,HOF Capital
+438,368,ASAPP,Emergence Capital Partners
+439,728,BitSight Technologies,Menlo Ventures
+439,446,BitSight Technologies,GGV Capital
+439,415,BitSight Technologies,Flybridge Capital Partners
+440,846,Cao Cao Mobility,People Electrical Appliance Group China
+440,1231,Cao Cao Mobility,Zhongrong International Trust
+441,969,Capitolis,Sequoia Capital
+441,576,Capitolis,Index Ventures
+441,933,Capitolis,S Capital
+442,490,Carbon,Google Ventures
+442,969,Carbon,Sequoia Capital
+442,1184,Carbon,Wakefield Group
+443,806,Clio,OMERS Private Equity
+443,1053,Clio,T. Rowe Price
+443,1074,Clio,Technology Crossover Ventures
+444,80,Cresta,Andreessen Horowitz
+444,504,Cresta,Greylock Partners
+444,969,Cresta,Sequoia Capital
+445,799,Exabeam,Norwest Venture Partners
+445,94,Exabeam,Aspect Ventures
+445,681,Exabeam,Lightspeed Venture Partners
+446,587,ezCater,Insight Venture Partners
+446,560,ezCater,ICONIQ Capital
+446,658,ezCater,Launchpad Venture Group
+447,1227,HomeLight,Zeev Ventures
+447,728,HomeLight,Menlo Ventures
+447,296,HomeLight,Crosslink Capital
+448,799,HoneyBook,Norwest Venture Partners
+448,537,HoneyBook,Hillsven Capital
+448,52,HoneyBook,Aleph
+449,1064,Infinidat,TPG Growth
+449,484,Infinidat,Goldman Sachs
+450,80,Mercury,Andreessen Horowitz
+450,271,Mercury,Coatue Management
+450,268,Mercury,Clocktower Technology Ventures
+451,669,Paxos,Liberty City Ventures
+451,897,Paxos,RRE Ventures
+451,738,Paxos,Mithril Capital Management
+452,158,SafetyCulture,Blackbird Ventures
+452,577,SafetyCulture,IndexVentures
+452,1102,SafetyCulture,Tiger Global Management
+453,117,SmartHR,BEENEXT
+453,1209,SmartHR,World Innovation Lab
+453,674,SmartHR,Light Street Capital
+454,725,Tonal,Mayfield Fund
+454,976,Tonal,Shasta Ventures
+454,653,Tonal,L Catterton
+455,581,Truepill,Initialized Capital
+455,1023,Truepill,Sound Ventures
+455,1059,Truepill,TI Platform Management
+456,586,Unite Us,Insight Partners
+456,969,Unite Us,Sequoia Capital
+456,576,Unite Us,Index Ventures
+457,1246,Verkada,next47
+457,409,Verkada,First Round Capital
+457,969,Verkada,Sequoia Capital
+458,879,Wayflyer,QED Investors
+458,310,Wayflyer,DST Global
+458,662,Wayflyer,Left Lane Capital
+459,299,Zhubajie,Cybernaut Growth Fund
+459,562,Zhubajie,IDG Capital
+460,65,Transcarent,Alta Partners
+460,465,Transcarent,General Catalyst
+460,619,Transcarent,Jove Equity Partners
+461,222,Trader Interactive,Carsales
+462,418,Glossier,Forerunner Ventures
+462,593,Glossier,Institutional Venture Partners
+462,1096,Glossier,Thrive Capital
+463,154,Hibob,Bessemer Venture Partners
+463,359,Hibob,Eight Roads Ventures
+463,145,Hibob,Battery Ventures
+464,639,Jobandtalent,Kibo Ventures
+464,1014,Jobandtalent,SoftBank Group
+464,101,Jobandtalent,Atomico
+465,838,Optimism,Paradigm
+465,553,Optimism,Huobi Ventures
+465,80,Optimism,Andreessen Horowitz
+466,1219,solarisBank,Yabeo Capital
+466,938,solarisBank,SBI Investment
+466,1182,solarisBank,Vulcan Capital
+467,567,WEMAKEPRICE,IMM Investment
+467,764,WEMAKEPRICE,NXC
+468,576,Alan,Index Ventures
+468,1076,Alan,Temasek
+468,864,Alan,Portag3 Ventures
+469,1143,Biren Technology,V FUND
+469,562,Biren Technology,IDG Capital
+469,499,Biren Technology,Green Pine Capital Partners
+470,1082,Voodoo,Tencent Holdings
+470,484,Voodoo,Goldman Sachs
+471,480,Carsome,Gobi Partners
+471,13,Carsome,500 Startups
+471,814,Carsome,Ondine Capital
+472,1094,CircleCI,Threshold Ventures
+472,144,CircleCI,Baseline Ventures
+472,526,CircleCI,Harrison Metal
+473,64,DealShare,Alpha Wave Global
+473,717,DealShare,Matrix Partners India
+473,1102,DealShare,Tiger Global Management
+474,65,DispatchHealth,Alta Partners
+474,891,DispatchHealth,Questa Capital
+474,355,DispatchHealth,Echo Health Venturesl
+475,318,Dragos,DataTribe
+475,372,Dragos,Energy Impact Partners
+475,58,Dragos,AllegisCyber Capital
+476,698,Gousto,MMC Ventures
+476,118,Gousto,BGF Ventures
+476,1137,Gousto,Unilever Ventures
+477,786,H2O.ai,Nexus Venture Partners
+477,1112,H2O.ai,Transamerica Ventures
+477,291,H2O.ai,Crane Venture Partners
+478,728,Harness,Menlo Ventures
+478,57,Harness,Alkeon Capital Management
+478,265,Harness,Citi Ventures
+479,1096,Harry's,Thrive Capital
+479,1102,Harry's,Tiger Global Management
+479,1076,Harry's,Temasek
+480,1070,PAX,Tao Capital Partners
+480,473,PAX,Global Asset Capital
+480,1102,PAX,Tiger Global Management
+481,576,Productboard,Index Ventures
+481,644,Productboard,Kleiner Perkins Caufield & Byers
+481,154,Productboard,Bessemer Venture Partners
+482,296,Reltio,Crosslink Capital
+482,1,Reltio,.406 Ventures
+482,960,Reltio,Sapphire Ventures
+483,1014,Spotter,SoftBank Group
+483,31,Spotter,Access Industries
+483,295,Spotter,Crossbeam Venture Partners
+484,379,Vestiaire Collective,Eurazeo
+484,564,Vestiaire Collective,IDInvest Partners
+484,136,Vestiaire Collective,Balderton Capital
+485,1040,Wave,Stripe
+485,426,Wave,Founders Fund
+485,839,Wave,Partech Partners
+486,502,ZenBusiness,Greycroft
+486,668,ZenBusiness,Lerer Hippeau
+486,462,ZenBusiness,Geekdom Fund
+487,1076,Bowery Farming,Temasek
+487,490,Bowery Farming,Google Ventures
+487,465,Bowery Farming,General Catalyst
+488,909,Greenlight,Relay Ventures
+488,1067,Greenlight,TTV Capital
+488,216,Greenlight,Canapi Ventures
+489,490,KeepTruckin,Google Ventures
+489,576,KeepTruckin,Index Ventures
+489,961,KeepTruckin,Scale Venture Partners
+490,1045,Odoo,Summit Partners
+490,800,Odoo,Noshaq
+490,1013,Odoo,Sofinnova Partners
+491,903,Skydance Media,RedBird Capital Partners
+491,200,Skydance Media,CJ ENM
+491,1082,Skydance Media,Tencent Holdings
+492,914,Uptake,Revolution
+492,771,Uptake,New Enterprise Associates
+492,225,Uptake,Caterpillar
+493,487,MoMo,Goodwater Capital
+493,1190,MoMo,Warburg Pincus
+493,451,MoMo,GS Growth
+494,27,Algolia,Accel
+494,72,Algolia,Alven Capital
+494,1037,Algolia,Storm Ventures
+495,646,Pattern,Knox Lane
+495,46,Pattern,Ainge Advisory
+495,220,Pattern,Carlson Private Capital Partners
+496,465,Spinny,General Catalyst
+496,362,Spinny,Eleation Capital
+496,107,Spinny,Avenir Growth Capital
+497,171,Trulioo,Blumberg Capital
+497,75,Trulioo,American Express Ventures
+497,114,Trulioo,BDC Venture Capital
+498,1014,Zume,SoftBank Group
+498,22,Zume,AME Cloud Ventures
+498,986,Zume,SignalFire
+499,616,AIWAYS,Jiangsu Sha Steel Group
+499,975,AIWAYS,Shanghai Puyin Industry
+499,434,AIWAYS,Funa Yuanchuang Technology
+500,837,Bitso,Pantera Capital
+500,879,Bitso,QED Investors
+500,275,Bitso,Coinbase Ventures
+501,135,BloomReach,Bain Capital Ventures
+501,1000,BloomReach,Sixth Street Growth
+501,681,BloomReach,Lightspeed Venture Partners
+502,382,Current,Expa
+502,879,Current,QED Investors
+502,422,Current,Foundation Capital
+503,80,Dialpad,Andreessen Horowitz
+503,490,Dialpad,Google Ventures
+503,966,Dialpad,Section 32
+504,354,G7 Networks,Eastern Bell Capital 32
+504,942,G7 Networks,SDIC CMC Investment Management
+504,1124,G7 Networks,Trustbridge Partners
+505,464,Gympass,General Atlantic
+505,1014,Gympass,SoftBank Group
+505,101,Gympass,Atomico
+506,969,MUSINSA,Sequoia Capital
+507,464,NuCom Group,General Atlantic
+508,983,Reify Health,Sierra Ventures
+508,145,Reify Health,Battery Ventures
+508,96,Reify Health,Asset Management Ventures
+509,396,Diamond Foundry,Fashion Tech Lab
+509,401,Diamond Foundry,Fidelity Investments
+509,1151,Diamond Foundry,Vast Ventures
+510,490,FullStory,Google Ventures
+510,644,FullStory,Kleiner Perkins Caufield & Byers
+510,1041,FullStory,Stripes Group
+511,1171,Lightricks,Viola Ventures
+511,586,Lightricks,Insight Partners
+511,266,Lightricks,ClalTech
+511,484,Lightricks,Goldman Sachs
+512,952,Opentrons,SOSV
+512,638,Opentrons,Khosla Ventures
+512,668,Opentrons,Lerer Hippeau
+513,426,ZocDoc,Founders Fund
+513,638,ZocDoc,Khosla Ventures
+513,484,ZocDoc,Goldman Sachs
+514,324,Accelerant,Deer Park Road
+514,68,Accelerant,Altamont Capital Partners
+514,361,Accelerant,Eldridge
+515,1228,Huaqin Telecom Technology,Zhangjiang Haocheng Venture Capital
+515,1185,Huaqin Telecom Technology,Walden International
+515,595,Huaqin Telecom Technology,Intel Capital
+516,17,Addepar,8VC
+516,301,Addepar,D1 Capital Partners
+516,1051,Addepar,Sway Ventures
+517,970,YITU Technology,Sequoia Capital China
+517,142,YITU Technology,Banyan Capital
+518,857,CloudWalk,Plug and Play Ventures
+518,1149,CloudWalk,Valor Capital Group
+518,310,CloudWalk,DST Global
+519,969,Retool,Sequoia Capital
+520,1233,Volocopter,btov Partners
+520,463,Volocopter,Geely
+520,595,Volocopter,Intel Capital
+521,1237,Acorns,e.ventures
+521,135,Acorns,Bain Capital Ventures
+521,502,Acorns,Greycroft
+522,1155,Aledade,Venrock
+522,210,Aledade,CVF Capital Partners
+522,23,Aledade,ARCH Venture Partners
+523,1102,CoinSwitch Kuber,Tiger Global Management
+523,971,CoinSwitch Kuber,Sequoia Capital India
+523,919,CoinSwitch Kuber,Ribbit Capital
+524,1001,ConcertAI,Sixth Street Partners
+524,323,ConcertAI,Declaration Partners
+524,720,ConcertAI,Maverick Ventures Israel
+525,422,Eightfold.ai,Foundation Capital
+525,593,Eightfold.ai,Institutional Venture Partners
+525,465,Eightfold.ai,General Catalyst
+526,1014,FirstCry,SoftBank Group
+526,936,FirstCry,SAIF Partners India
+526,1148,FirstCry,Valiant Capital Partners
+527,235,Forto,Cherry Ventures
+527,797,Forto,Northzone Ventures
+527,475,Forto,Global Founders Capital
+528,27,GoCardless,Accel
+528,841,GoCardless,Passion Capital
+528,136,GoCardless,Balderton Capital
+529,410,InVision,FirstMark Capital
+529,1102,InVision,Tiger Global Management
+529,560,InVision,ICONIQ Capital
+530,1082,Jeeves,Tencent Holdings
+530,207,Jeeves,CRV
+530,268,Jeeves,Clocktower Technology Ventures
+531,452,Medable,GSR Ventures
+531,960,Medable,Sapphire Ventures
+531,1039,Medable,Streamlined Ventures
+532,681,Moveworks,Lightspeed Venture Partners
+532,960,Moveworks,Sapphire Ventures
+532,644,Moveworks,Kleiner Perkins Caufield & Byers
+533,860,MX Technologies,Point72 Ventures
+533,845,MX Technologies,Pelion Venture Partners
+533,279,MX Technologies,Commerce Ventures
+534,27,PayFit,Accel
+534,1240,PayFit,frst
+534,641,PayFit,Kima Ventures
+535,561,ReCharge,ICONIQ Growth
+535,135,ReCharge,Bain Capital Ventures
+535,1045,ReCharge,Summit Partners
+536,638,Roofstock,Khosla Ventures
+536,135,Roofstock,Bain Capital Ventures
+536,681,Roofstock,Lightspeed Venture Partners
+537,1146,Urban Company,VY Capital
+537,27,Urban Company,Accel
+537,365,Urban Company,Elevation Capital
+538,1031,Rokt,Square Peg Capital
+538,1057,Rokt,TDM Growth Partners
+538,1102,Rokt,Tiger Global Management
+539,611,Starling Bank,JTC Group
+539,882,Starling Bank,Qatar Investment Authority
+539,400,Starling Bank,Fidelity Investment
+540,475,Ankorstore,Global Founders Capital
+540,45,Ankorstore,Aglae Ventures
+540,72,Ankorstore,Alven Capital
+541,970,4Paradigm,Sequoia Capital China
+541,239,4Paradigm,China Construction Bank
+541,140,4Paradigm,Bank of China
+542,1174,Advance Intelligence Group,Vision Plus Capital
+542,452,Advance Intelligence Group,GSR Ventures
+542,1229,Advance Intelligence Group,ZhenFund
+543,593,Aiven,Institutional Venture Partners
+543,101,Aiven,Atomico
+543,351,Aiven,Earlybird Venture Capital
+544,303,Akulaku,DCM Ventures
+544,562,Akulaku,IDG Capital
+544,982,Akulaku,Siam Commercial Bank
+545,1141,Apeel Sciences,Upfront Ventures
+545,1070,Apeel Sciences,Tao Capital Partners
+545,80,Apeel Sciences,Andreessen Horowitz
+546,706,AppsFlyer,Magma Venture Partners
+546,854,AppsFlyer,Pitango Venture Capital
+546,893,AppsFlyer,Qumra Capital
+547,897,Avant,RRE Ventures
+547,1101,Avant,Tiger Global
+547,104,Avant,August Capital
+548,573,Aviatrix,Ignition Partners
+548,420,Aviatrix,Formation 8
+548,207,Aviatrix,CRV
+549,29,BlaBlaCar,Accel Partners
+549,576,BlaBlaCar,Index Ventures
+549,587,BlaBlaCar,Insight Venture Partners
+550,796,Black Sesame Technologies,Northern Light Venture Capital
+550,1215,Black Sesame Technologies,Xiaomi
+550,438,Black Sesame Technologies,FutureX Capital
+551,1134,Bunq,Undisclosed
+552,587,Calm,Insight Venture Partners
+552,1064,Calm,TPG Growth
+552,1023,Calm,Sound Ventures
+553,322,Chipper Cash,Deciens Capital
+553,155,Chipper Cash,Bezos Expeditions
+553,13,Chipper Cash,500 Startups
+554,534,Clearco,Highland Capital Partners
+554,808,Clearco,Oak HC/FT Partners
+554,368,Clearco,Emergence Capital Partners
+555,681,ClickHouse,Lightspeed Venture Partners
+555,61,ClickHouse,Almaz Capital Partners
+555,69,ClickHouse,Altimeter Capital
+556,66,Clip,Alta Ventures Mexico
+556,464,Clip,General Atlantic
+556,1014,Clip,SoftBank Group
+557,159,Cloudinary,Blackstone
+557,154,Cloudinary,Bessemer Venture Partners
+558,17,Deliverr,8VC
+558,34,Deliverr,Activant Capital
+558,448,Deliverr,GLP Capital Partners
+559,80,Divvy Homes,Andreessen Horowitz
+559,212,Divvy Homes,Caffeinated Capital
+559,964,Divvy Homes,SciFi VC
+560,681,Dremio,Lightspeed Venture Partners
+560,905,Dremio,Redpoint Ventures
+560,799,Dremio,Norwest Venture Partners
+561,786,Druva,Nexus Venture Partners
+561,1080,Druva,Tenaya Capital
+561,969,Druva,Sequoia Capital
+562,627,Everlaw,K9 Ventures
+562,728,Everlaw,Menlo Ventures
+562,80,Everlaw,Andreessen Horowitz
+563,185,Exotec,Breega Capital
+563,601,Exotec,Iris Capital
+563,6,Exotec,360 Capital Partners
+564,854,Formlabs,Pitango Venture Capital
+564,306,Formlabs,DFJ Growth Fund
+564,427,Formlabs,Foundry Group
+565,1098,Guoquan Shihui,Tiantu Capital
+565,201,Guoquan Shihui,CMB International Capital
+565,1173,Guoquan Shihui,Vision Knight Capital
+566,1105,Hive,Tomales Bay Capital
+566,131,Hive,Bain & Company
+566,465,Hive,General Catalyst
+567,1230,HuiMin,Zheshang Venture Capital
+567,450,HuiMin,GP Capital
+567,1198,HuiMin,Western Capital Management
+568,159,ISN,Blackstone
+569,207,Iterable,CRV
+569,165,Iterable,Blue Cloud Ventures
+569,576,Iterable,Index Ventures
+570,732,Kajabi,Meritech Capital Partners
+570,1102,Kajabi,Tiger Global Management
+570,1028,Kajabi,Spectrum Equity
+571,586,Kaseya,Insight Partners
+571,1062,Kaseya,TPG Alternative & Renewable Technologies
+571,600,Kaseya,Ireland Strategic Investment Fund
+572,152,Keep,Bertelsmann Asia Investments
+572,446,Keep,GGV Capital
+572,750,Keep,Morningside Venture Capital
+573,576,KRY,Index Ventures
+573,292,KRY,Creandum
+573,27,KRY,Accel
+574,888,Loggi,Qualcomm Ventures
+574,1014,Loggi,SoftBank Group
+574,742,Loggi,Monashees+
+575,1014,LTK,SoftBank Group
+575,718,LTK,Maverick Capital
+576,946,Lunar,SEED Capital
+576,503,Lunar,Greyhound Capital
+576,1011,Lunar,Socii Capital
+577,886,Mafengwo,Qiming Venture Partners
+577,218,Mafengwo,Capital Today
+577,464,Mafengwo,General Atlantic
+578,810,Magic Leap,Obvious Ventures
+578,888,Magic Leap,Qualcomm Ventures
+578,80,Magic Leap,Andreessen Horowitz
+579,27,Misfits Market,Accel
+579,300,Misfits Market,D1 Capita Partners
+579,501,Misfits Market,Greenoaks Capital Management
+580,149,Modern Treasury,Benchmark
+580,69,Modern Treasury,Altimeter Capital
+580,892,Modern Treasury,Quiet Capital
+581,586,MURAL,Insight Partners
+581,1102,MURAL,Tiger Global Management
+581,492,MURAL,Gradient Ventures
+582,586,Mynt,Insight Partners
+582,1190,Mynt,Warburg Pincus
+582,110,Mynt,Ayala Corporation
+583,359,Neo4j,Eight Roads Ventures
+583,817,Neo4j,One Peak Partners
+583,292,Neo4j,Creandum
+584,80,Netlify,Andreessen Horowitz
+584,644,Netlify,Kleiner Perkins Caufield & Byers
+584,348,Netlify,EQT Ventures
+585,19,OCSiAl,A&NN
+585,931,OCSiAl,Rusnano
+586,970,Opay,Sequoia Capital China
+586,1024,Opay,Source Code Capital
+586,906,Opay,Redpoint Ventures China
+587,1246,Pipe,next47
+587,701,Pipe,MaC Venture Capital
+587,405,Pipe,FinVC
+588,1109,Preferred Networks,Toyota Motor Corporation
+588,740,Preferred Networks,Mizuho Financial Group
+588,385,Preferred Networks,FANUC
+589,1217,Quora,Y Combinator
+589,715,Quora,Matrix Partners
+589,149,Quora,Benchmark
+590,1171,Redis Labs,Viola Ventures
+590,326,Redis Labs,Dell Technologies Capital
+590,135,Redis Labs,Bain Capital Ventures
+591,613,SmartNews,Japan Post Capital
+591,477,SmartNews,Globis Capital Partners
+591,101,SmartNews,Atomico
+592,912,Spring Health,Rethink Impact
+592,1207,Spring Health,Work-Bench
+592,897,Spring Health,RRE Ventures
+593,969,StarkWare,Sequoia Capital
+593,838,StarkWare,Paradigm
+593,837,StarkWare,Pantera Capital
+594,638,SWORD Health,Khosla Ventures
+594,498,SWORD Health,Green Innovations
+594,426,SWORD Health,Founders Fund
+595,797,Tier,Northzone Ventures
+595,1199,Tier,White Star Capital
+595,803,Tier,Novator Partners
+596,652,Trendy Group International,L Capital Partners
+597,157,Unqork,BlackRock
+597,1234,Unqork,capitalG
+597,1210,Unqork,World Lab Innovation
+598,266,VerbIT,ClalTech
+598,1163,VerbIT,Vertex Ventures
+598,829,VerbIT,Oryzn Capital
+599,212,Virta Health,Caffeinated Capital
+599,810,Virta Health,Obvious Ventures
+599,1155,Virta Health,Venrock
+600,608,Xinchao Media,JD.com
+600,127,Xinchao Media,Baidu
+600,1174,Xinchao Media,Vision Plus Capital
+601,716,Xingyun Group,Matrix Partners China
+601,353,Xingyun Group,Eastern Bell Capital
+601,543,Xingyun Group,Hongtai Capital Holdings
+602,1082,XtalPi,Tencent Holdings
+602,15,XtalPi,5Y Capital
+602,970,XtalPi,Sequoia Capital China
+603,461,Zilch,Gauss Ventures
+603,1157,Zilch,Ventura Capital
+603,1236,Zilch,dmg ventures
+604,880,56PINGTAI,QF Capital
+604,878,56PINGTAI,QC Capital
+604,1135,56PINGTAI,Unicom Innovation Venture Capital
+605,23,Alzheon,ARCH Venture Partners
+605,60,Alzheon,Ally Bridge Group
+606,682,Aprogen,Lindeman Asia Investment
+606,787,Aprogen,Nichi-Iko Pharmaceutical
+607,530,Axtria,Helion Venture Partners
+607,134,Axtria,Bain Capital Tech Opportunities
+607,971,Axtria,Sequoia Capital India
+608,166,Cell C,Blue Label Telecoms
+608,768,Cell C,Net1 UEPS Technologies
+609,1144,China Cloud,V Star Capital
+609,445,China Cloud,GF Xinde Investment Management Co.
+609,520,China Cloud,Haitong Leading Capital Management
+610,586,CredAvenue,Insight Partners
+610,111,CredAvenue,B Capital Group
+610,681,CredAvenue,Lightspeed Venture Partners
+611,304,DeepBlue Technology,DESUN Capital
+611,1224,DeepBlue Technology,Yunfeng Capital
+611,730,DeepBlue Technology,Meridian Capital
+612,886,dMed Biopharmaceutical,Qiming Venture Partners
+612,1177,dMed Biopharmaceutical,Vivo Capital
+612,970,dMed Biopharmaceutical,Sequoia Capital China
+613,1076,Einride,Temasek
+613,126,Einride,BUILD Capital Partners
+613,797,Einride,Northzone Ventures
+614,785,EQRx,Nextech Invest
+614,224,EQRx,Casdin Capital
+614,490,EQRx,Google Ventures
+615,534,Everly Health,Highland Capital Partners
+615,781,Everly Health,Next Coast Ventures
+615,1009,Everly Health,SoGal Ventures
+616,294,Fair,CreditEase Fintech Investment Fund
+616,120,Fair,BMW i Ventures
+616,1014,Fair,SoftBank Group
+617,644,Flipboard,Kleiner Perkins Caufield & Byers
+617,278,Flipboard,Comcast Ventures
+617,586,Flipboard,Insight Partners
+618,1014,Globality,SoftBank Group
+619,1128,Hosjoy,U.S.-China Green Fund
+619,424,Hosjoy,Founder H Fund
+619,921,Hosjoy,Richland Equities
+620,562,Huisuanzhang,IDG Capital
+620,458,Huisuanzhang,Gaocheng Capital
+620,264,Huisuanzhang,Chuanrong Capital
+621,256,HuJiang,China Minsheng Investment
+621,127,HuJiang,Baidu
+621,1188,HuJiang,Wanxin Media
+622,1221,Hyperchain,Yinhong Equity Investment Fund
+622,346,Hyperchain,E Fund
+622,572,Hyperchain,Ideal International
+623,886,iTutorGroup,Qiming Venture Partners
+623,1077,iTutorGroup,Temasek Holdings
+623,991,iTutorGroup,Silverlink Capital
+624,716,JimuBox,Matrix Partners China
+624,1156,JimuBox,Ventech China
+624,981,JimuBox,Shunwei Capital Partners
+625,332,Juma Peisong,Ding Xiang Capital
+625,773,Juma Peisong,New Hope Fund
+625,998,Juma Peisong,Sino-Ocean Capital
+626,576,Justworks,Index Ventures
+626,1096,Justworks,Thrive Capital
+626,135,Justworks,Bain Capital Ventures
+627,1225,Keenon Robotics,Yunqi Partners
+627,1014,Keenon Robotics,SoftBank Group
+627,1245,Keenon Robotics,iVision Ventures
+628,970,Kuaigou Dache,Sequoia Capital China
+628,582,Kuaigou Dache,InnoVision Capital
+628,884,Kuaigou Dache,Qianhai Fund of Funds
+629,42,LifeMiles,Advent International
+631,971,MobiKwik,Sequoia Capital India
+631,1089,MobiKwik,The Times Group
+631,449,MobiKwik,GMO VenturePartners
+632,1190,Modernizing Medicine,Warburg Pincus
+632,1045,Modernizing Medicine,Summit Partners
+632,959,Modernizing Medicine,Sands Capital
+633,629,OVH,KKR
+633,1108,OVH,TowerBrook Capital Partners
+634,983,Phenom People,Sierra Ventures
+634,26,Phenom People,AXA Venture Partners
+634,984,Phenom People,Sigma Prime Ventures
+635,1024,Pipa Coding,Source Code Capital
+635,1213,Pipa Coding,XVC Venture Capital
+635,536,Pipa Coding,Hillhouse Capital Management
+636,241,Qingting FM,China Culture Industrial Investment Fund
+636,1193,Qingting FM,We Capital
+636,257,Qingting FM,China Minsheng Investment Group
+637,343,Rad Power Bikes,Durable Capital Partners
+637,231,Rad Power Bikes,Cercano Management
+637,1053,Rad Power Bikes,T. Rowe Price
+638,711,Shukun Technology,Marathon Venture Partners
+638,548,Shukun Technology,Huagai Capital
+638,240,Shukun Technology,China Creation Ventures
+639,886,Shulan Health,Qiming Venture Partners
+640,258,SITECH DEV,China Prosperity Capital
+641,1016,Snapdeal,SoftBankGroup
+641,157,Snapdeal,BlackRock
+641,55,Snapdeal,Alibaba Group
+642,75,SumUp,American Express Ventures
+642,484,SumUp,Goldman Sachs
+642,133,SumUp,Bain Capital Credit
+643,759,TalkingData,N5 Capital
+643,205,TalkingData,CR Capital Mgmt
+643,607,TalkingData,JD Digits
+644,1131,TUNGEE,UNITY VENTURES
+644,886,TUNGEE,Qiming Venture Partners
+644,446,TUNGEE,GGV Capital
+645,978,UISEE Technology,Shenzhen Capital Group
+645,925,UISEE Technology,Robert Bosch Venture Capital
+645,968,UISEE Technology,SeptWolves Ventures
+646,970,Valgen Medtech,Sequoia Capital China
+646,254,Valgen Medtech,China Life Investment Holding Company
+646,886,Valgen Medtech,Qiming Venture Partners
+647,557,Vectra Networks,IA Ventures
+647,638,Vectra Networks,Khosla Ventures
+647,22,Vectra Networks,AME Cloud Ventures
+648,845,Venafi,Pelion Venture Partners
+648,422,Venafi,Foundation Capital
+648,1093,Venafi,Thoma Bravo
+649,886,Wacai,Qiming Venture Partners
+649,237,Wacai,China Broadband Capital
+649,196,Wacai,CDH Investments
+650,174,WeBull,Bojiang Capital
+650,542,WeBull,Hongdao Capital
+650,741,WeBull,Mobai Capital
+651,315,WTOIP,Dark Horse Technology Group
+651,546,WTOIP,Hopu Investment Management
+651,635,WTOIP,Kefa Capital
+652,769,Xiaobing,NetEase Capital
+652,796,Xiaobing,Northern Light Venture Capital
+652,734,Xiaobing,Microsoft
+653,446,Xiaoe Tech,GGV Capital
+653,536,Xiaoe Tech,Hillhouse Capital Management
+653,562,Xiaoe Tech,IDG Capital
+654,55,Yiguo,Alibaba Group
+654,629,Yiguo,KKR
+654,484,Yiguo,Goldman Sachs
+655,1024,Yimidida,Source Code Capital
+655,476,Yimidida,Global Logistic Properties
+655,626,Yimidida,K2VC
+656,353,Yipin Shengxian,Eastern Bell Capital
+656,218,Yipin Shengxian,Capital Today
+656,690,Yipin Shengxian,Longzhu Capital
+657,97,Ynsect,Astanor Ventures
+657,1141,Ynsect,Upfront Ventures
+657,564,Ynsect,IDInvest Partners
+658,81,Hello TransTech,Ant Financial Services Group
+658,446,Hello TransTech,GGV Capital
+659,970,Miaoshou Doctor,Sequoia Capital China
+659,886,Miaoshou Doctor,Qiming Venture Partners
+659,1082,Miaoshou Doctor,Tencent Holdings
+660,463,ECARX,Geely
+660,949,ECARX,SIG Asia Investments
+660,261,ECARX,China State Capital Venture Capital Fund
+661,638,Eat Just,Khosla Ventures
+661,547,Eat Just,Horizons Ventures
+661,426,Eat Just,Founders Fund
+662,1053,Trumid,T. Rowe Price
+662,336,Trumid,Dragoneer Investment Group
+662,157,Trumid,BlackRock
+663,17,Qualia,8VC
+663,728,Qualia,Menlo Ventures
+663,1102,Qualia,Tiger Global Management
+664,716,Beisen,Matrix Partners China
+664,970,Beisen,Sequoia Capital China
+664,467,Beisen,Genesis Capital
+665,615,Earnix,Jerusalem Venture Partners
+665,602,Earnix,Israel Growth Partners
+665,586,Earnix,Insight Partners
+666,446,Kujiale,GGV Capital
+666,562,Kujiale,IDG Capital
+666,683,Kujiale,Linear Venture
+667,1218,Orca Security,YL Ventures
+667,905,Orca Security,Redpoint Ventures
+667,446,Orca Security,GGV Capital
+668,905,Apus Group,Redpoint Ventures
+668,886,Apus Group,Qiming Venture Partners
+668,234,Apus Group,Chengwei Capital
+669,601,Forte Labs,Iris Capital
+669,27,Forte Labs,Accel
+669,360,Forte Labs,Elaia Partners
+670,262,CureFit,Chiratae Ventures
+670,27,CureFit,Accel
+670,633,CureFit,Kalaari Capital
+671,55,DT Dream,Alibaba Group
+671,244,DT Dream,China Everbright Investment Management
+671,1222,DT Dream,Yinxinggu Capital
+672,905,fabric,Redpoint Ventures
+672,799,fabric,Norwest Venture Partners
+672,983,fabric,Sierra Ventures
+673,663,JOLLY Information Technology,Legend Capital
+673,196,JOLLY Information Technology,CDH Investments
+673,970,JOLLY Information Technology,Sequoia Capital China
+674,722,K Health,Max Ventures
+674,709,K Health,Mangrove Capital Partners
+674,4,K Health,14W
+675,1190,Mofang Living,Warburg Pincus
+675,108,Mofang Living,Aviation Industry Corporation of China
+676,576,Spendesk,Index Ventures
+676,359,Spendesk,Eight Roads Ventures
+676,464,Spendesk,General Atlantic
+677,586,TaxBit,Insight Partners
+677,275,TaxBit,Coinbase Ventures
+677,843,TaxBit,PayPal Ventures
+678,751,XiaoZhu,Morningside Ventures
+678,218,XiaoZhu,Capital Today
+678,610,XiaoZhu,JOY Capital
+679,1024,Yijiupi,Source Code Capital
+679,727,Yijiupi,Meituan Dianping
+679,1082,Yijiupi,Tencent Holdings
+680,1024,YunQuNa,Source Code Capital
+680,271,YunQuNa,Coatue Management
+680,303,YunQuNa,DCM Ventures
+681,248,Bordrin Motors,China Grand Prosperity Investment
+681,208,Bordrin Motors,CSC Group
+682,1005,Aleo,Slow Ventures
+682,80,Aleo,Andreessen Horowitz
+682,1014,Aleo,SoftBank Group
+683,127,Coocaa,Baidu
+683,1082,Coocaa,Tencent Holdings
+684,464,Gymshark,General Atlantic
+685,662,M1 Finance,Left Lane Capital
+685,268,M1 Finance,Clocktower Technology Ventures
+685,620,M1 Finance,Jump Capital
+686,1069,Ouyeel,Taigang Venture Capital
+687,640,SonderMind,Kickstart Fund
+687,465,SonderMind,General Catalyst
+687,342,SonderMind,Drive Capital
+688,908,Astranis Space Technologies,Refactor Capital
+688,80,Astranis Space Technologies,Andreessen Horowitz
+688,403,Astranis Space Technologies,Fifty Years Fund
+689,475,Away,Global Founders Capital
+689,278,Away,Comcast Ventures
+689,418,Away,Forerunner Ventures
+690,965,Cabify,Seaya Ventures
+690,831,Cabify,Otter Rock Capital
+690,900,Cabify,Rakuten
+691,629,Clarify Health,KKR
+691,95,Clarify Health,Aspenwood Ventures
+691,1027,Clarify Health,Spark Capital
+692,504,Coda,Greylock Partners
+692,465,Coda,General Catalyst
+692,638,Coda,Khosla Ventures
+693,823,Deezer,Orange Digital Ventures
+693,31,Deezer,Access Industries
+694,985,Degreed,Signal Peak Ventures
+694,833,Degreed,Owl Ventures
+694,620,Degreed,Jump Capital
+695,778,Deliverect,Newion Partners
+695,1006,Deliverect,SmartFin Capital
+695,807,Deliverect,OMERS Ventures
+696,80,Envoy,Andreessen Horowitz
+696,581,Envoy,Initialized Capital
+696,1120,Envoy,TriplePoint Capital
+697,347,Epidemic Sound,EQT Partners
+697,159,Epidemic Sound,Blackstone
+698,178,Figment,Bonfire Ventures
+698,1126,Figment,Two Sigma Ventures
+698,387,Figment,FJ Labs
+699,1060,Firebolt,TLV Partners
+699,1227,Firebolt,Zeev Ventures
+699,154,Firebolt,Bessemer Venture Partners
+700,971,Five Star Business Finance,Sequoia Capital India
+700,1102,Five Star Business Finance,Tiger Global Management
+700,1081,Five Star Business Finance,Tencent
+701,530,GupShup,Helion Venture Partners
+701,1102,GupShup,Tiger Global Management
+701,207,GupShup,CRV
+702,771,Kong,New Enterprise Associates
+702,207,Kong,CRV
+702,576,Kong,Index Ventures
+703,771,Koudai,New Enterprise Associates
+703,1102,Koudai,Tiger Global Management
+703,1081,Koudai,Tencent
+704,584,Panther Labs,Innovation Endeavors
+704,1247,Panther Labs,s28 Capital
+704,681,Panther Labs,Lightspeed Venture Partners
+705,581,Papa,Initialized Capital
+705,215,Papa,Canaan Partners
+705,1023,Papa,Sound Ventures
+706,971,Pristyn Care,Sequoia Capital India
+706,551,Pristyn Care,Hummingbird Ventures
+706,375,Pristyn Care,Epiq Capital
+707,971,Rebel Foods,Sequoia Capital India
+707,676,Rebel Foods,Lightbox Ventures
+707,271,Rebel Foods,Coatue Management
+708,1217,Salt Security,Y Combinator
+708,933,Salt Security,S Capital
+708,1080,Salt Security,Tenaya Capital
+709,157,Scalable Capital,BlackRock
+709,1084,Scalable Capital,Tengelmann Ventures
+709,539,Scalable Capital,Holtzbrinck Ventures
+710,712,SparkCognition,March Capital Partners
+710,1076,SparkCognition,Temasek
+710,333,SparkCognition,Doha Venture Capital
+711,487,Stash,Goodwater Capital
+711,374,Stash,Entree Capital
+711,1147,Stash,Valar Ventures
+712,121,Symphony,BNP Paribas
+712,484,Symphony,Goldman Sachs
+712,488,Symphony,Google
+713,681,Tripledot,Lightspeed Venture Partners
+713,31,Tripledot,Access Industries
+713,361,Tripledot,Eldridge
+714,994,VideoAmp,Simon Equity Partners
+714,1192,VideoAmp,Wavemaker Partners
+714,83,VideoAmp,Anthem Venture Partners
+715,850,Yidian Zixun,Phoenix New Media
+715,1097,Yidian Zixun,Tianjin Haihe Industry Fund
+716,154,Yotpo,Bessemer Venture Partners
+716,1170,Yotpo,Vintage Investment Partners
+716,171,Yotpo,Blumberg Capital
+717,873,Neon,Propel Venture Partners
+717,742,Neon,Monashees+
+717,113,Neon,BBVA
+718,1045,Veepee,Summit Partners
+718,881,Veepee,Qatar Holding
+719,154,Alloy,Bessemer Venture Partners
+719,373,Alloy,Eniac Ventures
+719,216,Alloy,Canapi Ventures
+720,17,Epirus,8VC
+720,146,Epirus,Bedrock Capital
+720,192,Epirus,Broom Ventures
+721,970,Klook,Sequoia Capital China
+721,484,Klook,Goldman Sachs
+721,716,Klook,Matrix Partners China
+722,499,Yaoshibang,Green Pine Capital Partners
+722,603,Yaoshibang,Ivy Capital
+722,303,Yaoshibang,DCM Ventures
+723,728,Signifyd,Menlo Ventures
+723,911,Signifyd,Resolute Ventures
+723,557,Signifyd,IA Ventures
+724,713,Motorway,Marchmont Ventures
+724,120,Motorway,BMW i Ventures
+724,576,Motorway,Index Ventures
+725,99,RIDI,Atinum Investment
+725,281,RIDI,Company K Partners
+725,447,RIDI,GIC
+726,940,Athletic Greens,SC.Holdings
+726,801,Athletic Greens,Not Boring Capital
+726,175,Athletic Greens,Bolt Ventures
+727,484,GPclub,Goldman Sachs
+728,697,Grove Collaborative,MHS Capital
+728,784,Grove Collaborative,NextView Ventures
+728,725,Grove Collaborative,Mayfield Fund
+729,41,Tongdun Technology,Advantech Capital
+729,1078,Tongdun Technology,Temasek Holdings Ltd.
+729,1099,Tongdun Technology,Tiantu Capital Co.
+730,886,Unisound,Qiming Venture Partners
+730,251,Unisound,China Internet Investment Fund
+730,888,Unisound,Qualcomm Ventures
+731,154,Betterment,Bessemer Venture Partners
+731,728,Betterment,Menlo Ventures
+731,85,Betterment,Anthermis
+732,956,Cava Group,SWaN & Legend Ventures
+732,915,Cava Group,Revolution Growth
+732,599,Cava Group,Invus Group
+733,581,CoinTracker,Initialized Capital
+733,465,CoinTracker,General Catalyst
+733,649,CoinTracker,Kraken Ventures
+734,586,DistroKid,Insight Partners
+734,992,DistroKid,Silversmith Capital Partners
+734,1030,DistroKid,Spotify
+735,1227,Domestika,Zeev Ventures
+735,453,Domestika,GSV Ventures
+736,986,Flock Freight,SignalFire
+736,448,Flock Freight,GLP Capital Partners
+736,490,Flock Freight,Google Ventures
+737,1223,InSightec,York Capital Management
+737,442,InSightec,GE Healthcare
+737,647,InSightec,Koch Disruptive Technologies
+738,586,Island,Insight Partners
+738,969,Island,Sequoia Capital
+738,1041,Island,Stripes Group
+739,662,iTrustCapital,Left Lane Capital
+739,1186,iTrustCapital,Walden Venture Capital
+740,634,Konfio,Kaszek Ventures
+740,879,Konfio,QED Investors
+740,596,Konfio,International Finance Corporation
+741,47,LinkTree,AirTree Ventures
+741,586,LinkTree,Insight Partners
+741,576,LinkTree,Index Ventures
+742,263,Loadsmart,Chromo Invest
+742,705,Loadsmart,Maersk Growth
+742,157,Loadsmart,BlackRock
+743,669,Lukka,Liberty City Ventures
+743,1022,Lukka,Soros Fund Management
+743,1043,Lukka,Summer Capital
+744,271,Manner,Coatue Management
+744,515,Manner,H Capital
+744,218,Manner,Capital Today
+745,1134,The Brandtech Group,Undisclosed
+746,684,TravelPerk,LocalGlobe
+746,642,TravelPerk,Kinnevik
+746,398,TravelPerk,Felix Capital
+747,681,YugaByte,Lightspeed Venture Partners
+747,326,YugaByte,Dell Technologies Capital
+747,1203,YugaByte,Wipro Ventures
+748,410,Intercom,FirstMark Capital
+748,1102,Intercom,Tiger Global Management
+749,739,OVO Energy,Mitsubishi Corporation
+749,723,OVO Energy,Mayfair Equity Partners
+750,123,BigID,BOLDstart Ventures
+750,937,BigID,SAP.iO Fund
+750,961,BigID,Scale Venture Partners
+751,969,CaptivateIQ,Sequoia Capital
+751,1217,CaptivateIQ,Y Combinator
+751,27,CaptivateIQ,Accel
+752,1082,Flipdish,Tencent Holdings
+752,1102,Flipdish,Tiger Global Management
+752,475,Flipdish,Global Founders Capital
+753,80,Honor Technology,Andreessen Horowitz
+753,874,Honor Technology,Prosus Ventures
+753,1096,Honor Technology,Thrive Capital
+754,331,Incode Technologies,Dila Capital
+754,429,Incode Technologies,Framework Ventures
+754,8,Incode Technologies,3L
+755,970,Kuaikan Manhua,Sequoia Capital China
+755,202,Kuaikan Manhua,CMC Capital Partners
+755,1082,Kuaikan Manhua,Tencent Holdings
+756,841,Marshmallow,Passion Capital
+756,529,Marshmallow,Hedosophia
+756,832,Marshmallow,Outrun Ventures
+757,614,Mythical Games,Javelin Venture Partners
+757,1042,Mythical Games,Struck Capital
+757,71,Mythical Games,Alumni Ventures Group
+758,703,Route,Madrona Venture Group
+758,141,Route,Banner Ventures
+758,387,Route,FJ Labs
+759,80,Tackle.io,Andreessen Horowitz
+759,154,Tackle.io,Bessemer Venture Partners
+759,271,Tackle.io,Coatue Management
+760,1111,Nexii,Trane Technologies
+760,541,Nexii,Honeywell
+761,981,GalaxySpace,Shunwei Capital Partners
+761,15,GalaxySpace,5Y Capital
+761,663,GalaxySpace,Legend Capital
+762,1187,Insider,Wamda Capital
+762,369,Insider,Endeavor
+762,924,Insider,Riverwood Capital
+763,285,Spiber,Cool Japan Fund
+763,604,Spiber,JAFCO
+763,1086,Spiber,The Carlyle Group
+764,1162,Ada Support,Version One Ventures
+764,154,Ada Support,Bessemer Venture Partners
+764,410,Ada Support,FirstMark Capital
+765,290,AgentSync,Craft Ventures
+765,212,AgentSync,Caffeinated Capital
+765,820,AgentSync,Operator Collective
+766,287,Alation,Costanoa Ventures
+766,317,Alation,Data Collective
+766,957,Alation,Salesforce Ventures
+767,42,BigPanda,Advent International
+767,145,BigPanda,Battery Ventures
+767,972,BigPanda,Sequoia Capital Israel
+768,971,CarDekho,Sequoia Capital India
+768,536,CarDekho,Hillhouse Capital Management
+768,1046,CarDekho,Sunley House Capital Management
+769,586,Copado,Insight Partners
+769,957,Copado,Salesforce Ventures
+769,848,Copado,Perpetual Investors
+770,896,DailyPay,RPM Ventures
+770,591,DailyPay,Inspiration Ventures
+770,221,DailyPay,Carrick Capital Partners
+771,862,FloQast,Polaris Partners
+771,586,FloQast,Insight Partners
+771,799,FloQast,Norwest Venture Partners
+772,27,Gem,Accel
+772,504,Gem,Greylock Partners
+772,732,Gem,Meritech Capital Partners
+773,446,GrubMarket,GGV Capital
+773,157,GrubMarket,BlackRock
+773,21,GrubMarket,ACE & Company
+774,410,Helium Systems,FirstMark Capital
+774,1102,Helium Systems,Tiger Global Management
+774,389,Helium Systems,FTX Venture
+775,411,Inari,Flagship Pioneering
+775,53,Inari,Alexandria Venture Investments
+775,598,Inari,Investment Corporation of Dubai
+776,446,Jokr,GGV Capital
+776,1102,Jokr,Tiger Global Management
+776,502,Jokr,Greycroft
+777,621,LivSpace,Jungle Ventures
+777,530,LivSpace,Helion Venture Partners
+777,569,LivSpace,INGKA Investments
+778,1015,Merama,SoftBank Latin America Fund
+778,42,Merama,Advent International
+778,136,Merama,Balderton Capital
+779,888,MindTickle,Qualcomm Ventures
+779,27,MindTickle,Accel
+779,215,MindTickle,Canaan Partners
+780,654,MyGlamm,L'Occitane
+780,1117,MyGlamm,Trifecta Capital
+780,154,MyGlamm,Bessemer Venture Partners
+781,642,Oda,Kinnevik
+781,1014,Oda,SoftBank Group
+781,874,Oda,Prosus Ventures
+782,837,Offchain Labs,Pantera Capital
+782,863,Offchain Labs,Polychain Capital
+782,681,Offchain Labs,Lightspeed Venture Partners
+783,838,Phantom,Paradigm
+783,80,Phantom,Andreessen Horowitz
+783,620,Phantom,Jump Capital
+784,576,Pilot.com,Index Ventures
+784,969,Pilot.com,Sequoia Capital
+784,155,Pilot.com,Bezos Expeditions
+785,779,Prime Medicine,Newpath Partners
+785,490,Prime Medicine,Google Ventures
+785,384,Prime Medicine,F-Prime Capital
+786,27,Public,Accel
+786,502,Public,Greycroft
+786,40,Public,Advancit Capital
+787,703,Qumulo,Madrona Venture Group
+787,644,Qumulo,Kleiner Perkins Caufield & Byers
+787,534,Qumulo,Highland Capital Partners
+788,839,Rohlik,Partech Partners
+788,576,Rohlik,Index Ventures
+788,887,Rohlik,Quadrille Capital
+789,724,SeekOut,Mayfield
+789,703,SeekOut,Madrona Venture Group
+789,1102,SeekOut,Tiger Global Management
+790,562,SmartMore,IDG Capital
+790,1229,SmartMore,ZhenFund
+790,970,SmartMore,Sequoia Capital China
+791,471,Tealium,Georgian Partners
+791,989,Tealium,Silver Lake
+791,866,Tealium,Presidio Ventures
+792,888,UpGrad,Qualcomm Ventures
+792,27,UpGrad,Accel
+792,215,UpGrad,Canaan Partners
+793,559,Workhuman,ICG
+794,799,Xpressbees,Norwest Venture Partners
+794,597,Xpressbees,Investcorp
+794,159,Xpressbees,Blackstone
+795,197,L&P Cosmetic,CDIB Capital
+796,932,Mininglamp Technology,Russia-China Investment Fund
+796,1082,Mininglamp Technology,Tencent Holdings
+796,970,Mininglamp Technology,Sequoia Capital China
+797,970,Luoji Siwei,Sequoia Capital China
+797,886,Luoji Siwei,Qiming Venture Partners
+797,1082,Luoji Siwei,Tencent Holdings
+798,487,IRL,Goodwater Capital
+798,414,IRL,Floodgate
+798,426,IRL,Founders Fund
+799,644,Modern Health,Kleiner Perkins Caufield & Byers
+799,44,Modern Health,Afore Capital
+799,426,Modern Health,Founders Fund
+800,886,Tuhu,Qiming Venture Partners
+800,1220,Tuhu,Yaxia Automobile
+800,394,Tuhu,Far East Horizon
+801,715,CloudBees,Matrix Partners
+801,681,CloudBees,Lightspeed Venture Partners
+801,1161,CloudBees,Verizon Ventures
+802,465,Elemy,General Catalyst
+802,160,Elemy,Bling Capital
+802,397,Elemy,Felicis Ventures
+803,845,Guideline,Pelion Venture Partners
+803,422,Guideline,Foundation Capital
+803,1093,Guideline,Thoma Bravo
+804,410,Happy Money,FirstMark Capital
+804,84,Happy Money,Anthemis
+804,203,Happy Money,CMFG Ventures
+805,1155,Rebellion Defense,Venrock
+805,584,Rebellion Defense,Innovation Endeavors
+805,588,Rebellion Defense,Insights Partners
+806,345,STORD,Dynamo VC
+806,1048,STORD,Susa Ventures
+806,426,STORD,Founders Fund
+807,681,At-Bay,Lightspeed Venture Partners
+807,638,At-Bay,Khosla Ventures
+807,758,At-Bay,Munich Re Ventures
+808,259,TELD,China Reform Fund
+808,459,TELD,Gaopeng Capital
+808,617,TELD,Jinhui Xingye
+809,594,Acko General Insurance,Intact Ventures
+809,758,Acko General Insurance,Munich Re Ventures
+809,464,Acko General Insurance,General Atlantic
+810,971,apna,Sequoia Capital India
+810,926,apna,Rocketship.vc
+810,679,apna,Lightspeed India Partners
+811,771,Beyond Identity,New Enterprise Associates
+811,647,Beyond Identity,Koch Disruptive Technologies
+811,381,Beyond Identity,Evolution Equity Partners
+812,12,Carousell,500 Global
+812,901,Carousell,Rakuten Ventures
+812,482,Carousell,Golden Gate Ventures
+813,465,Chief,General Catalyst
+813,592,Chief,Inspired Capital
+813,415,Chief,Flybridge Capital Partners
+814,863,CoinDCX,Polychain Capital
+814,275,CoinDCX,Coinbase Ventures
+814,620,CoinDCX,Jump Capital
+815,696,Daily Harvest,M13
+815,681,Daily Harvest,Lightspeed Venture Partners
+815,687,Daily Harvest,Lone Pine Capital
+816,519,Enpal,HV Capital
+816,1014,Enpal,SoftBank Group
+816,157,Enpal,BlackRock
+817,358,eSentire,Edison Partners
+817,471,eSentire,Georgian Partners
+817,1160,eSentire,VentureLink
+818,1212,Firefly Aerospace,XBTO Ventures
+818,902,Firefly Aerospace,Raven One Ventures
+818,950,Firefly Aerospace,SK Ventures
+819,638,Fundbox,Khosla Ventures
+819,465,Fundbox,General Catalyst
+819,171,Fundbox,Blumberg Capital
+820,869,G2,Pritzker Group Venture Capital
+820,27,G2,Accel
+820,554,G2,Hyde Park Venture Partners
+821,169,Gaussian Robotics,BlueRun Ventures
+821,493,Gaussian Robotics,Grand Flight Investment
+821,727,Gaussian Robotics,Meituan Dianping
+822,1027,GetYourGuide,Spark Capital
+822,535,GetYourGuide,Highland Europe
+822,1047,GetYourGuide,Sunstone Capital
+823,262,GlobalBees,Chiratae Ventures
+823,1014,GlobalBees,SoftBank Group
+823,1117,GlobalBees,Trifecta Capital
+824,89,Ivalua,Ardian
+824,1102,Ivalua,Tiger Global Management
+824,629,Ivalua,KKR
+825,1098,Juanpi,Tiantu Capital
+825,935,Juanpi,SAIF Partners China
+825,780,Juanpi,Newsion Venture Capital
+826,17,Karat,8VC
+826,799,Karat,Norwest Venture Partners
+826,1102,Karat,Tiger Global Management
+827,1196,LEAD School,WestBridge Capital
+827,453,LEAD School,GSV Ventures
+827,364,LEAD School,Elevar Equity
+828,105,Nexthink,Auriga
+828,457,Nexthink,Galeo Ventures
+828,535,Nexthink,Highland Europe
+829,446,People.ai,GGV Capital
+829,681,People.ai,Lightspeed Venture Partners
+829,560,People.ai,ICONIQ Capital
+830,1086,Pharmapacks,The Carlyle Group
+831,1096,Rightway,Thrive Capital
+831,638,Rightway,Khosla Ventures
+831,1102,Rightway,Tiger Global Management
+832,30,Sennder,Accelm Scania Growth Capital
+832,657,Sennder,Lakestar
+833,822,Sisense,Opus Capital
+833,468,Sisense,Genesis Partners
+833,145,Sisense,Battery Ventures
+834,586,Staffbase,Insight Partners
+834,1237,Staffbase,e.ventures
+834,464,Staffbase,General Atlantic
+835,1227,Sunbit,Zeev Ventures
+835,509,Sunbit,Group11
+835,236,Sunbit,Chicago Ventures
+836,340,TangoMe,Draper Fisher Jurtson
+836,888,TangoMe,Qualcomm Ventures
+836,55,TangoMe,Alibaba Group
+837,709,The Bank of London,Mangrove Capital Partners
+837,4,The Bank of London,14W
+837,419,The Bank of London,ForgeLight
+838,684,Zego,LocalGlobe
+838,136,Zego,Balderton Capital
+838,1071,Zego,Target Global
+839,147,Nxin,Beijing Juneng Hesheng Industry Investment Fund
+839,148,Nxin,Beijing Shuju Xinrong Fund
+840,406,Mamaearth,Fireside Ventures
+840,971,Mamaearth,Sequoia Capital India
+840,1036,Mamaearth,Stellaris Venture Partners
+841,579,Radius Payment Solutions,Inflexion Private Equity
+842,936,Rivigo,SAIF Partners India
+842,1190,Rivigo,Warburg Pincus
+842,1118,Rivigo,Trifecta Capital Advisors
+843,484,Rubicon,Goldman Sachs
+843,667,Rubicon,Leonardo DiCaprio
+843,870,Rubicon,Promecap
+844,132,Socar,Bain Capital
+844,70,Socar,Altos Ventures
+844,1021,Socar,Songhyun Investment
+845,465,MobileCoin,General Catalyst
+845,437,MobileCoin,Future Ventures
+845,24,MobileCoin,AU21
+846,426,Density,Founders Fund
+846,1141,Density,Upfront Ventures
+846,2,Density,01 Advisors
+847,771,Instabase,New Enterprise Associates
+847,504,Instabase,Greylock Partners
+847,80,Instabase,Andreessen Horowitz
+848,970,Jiuxian,Sequoia Capital China
+848,920,Jiuxian,Rich Land Capital
+848,733,Jiuxian,Merrysunny Wealth
+849,338,Matrixport,Dragonfly Captial
+849,886,Matrixport,Qiming Venture Partners
+849,310,Matrixport,DST Global
+850,134,Mixpanel,Bain Capital Tech Opportunities
+850,80,Mixpanel,Andreessen Horowitz
+850,969,Mixpanel,Sequoia Capital
+851,435,Sendbird,FundersClub
+851,1217,Sendbird,Y Combinator
+851,1102,Sendbird,Tiger Global Management
+852,595,OrCam Technologies,Intel Capital
+852,109,OrCam Technologies,Aviv Venture Capital
+853,970,Leap Motor,Sequoia Capital China
+853,491,Leap Motor,Gopher Asset Management
+853,974,Leap Motor,Shanghai Electric Group
+854,485,1KMXC,Goldman Sachs Asset Management
+854,944,1KMXC,SDP Investment
+854,55,1KMXC,Alibaba Group
+855,629,58 Daojia,KKR
+855,55,58 Daojia,Alibaba Group
+855,853,58 Daojia,Ping An Insurance
+856,536,Agile Robots,Hillhouse Capital Management
+856,970,Agile Robots,Sequoia Capital China
+856,683,Agile Robots,Linear Venture
+857,970,Aibee,Sequoia Capital China
+857,666,Aibee,Lenovo Capital and Incubator
+857,508,Aibee,Group GSR Ventures
+858,136,Aircall,Balderton Capital
+858,783,Aircall,Next World Capital
+858,339,Aircall,Draper Esprit
+859,1020,Ajaib,Softbank Ventures Asia
+859,63,Ajaib,Alpha JWC Ventures
+859,590,Ajaib,Insignia Ventures Partners
+860,612,Alto Pharmacy,Jackson Square Ventures
+860,501,Alto Pharmacy,Greenoaks Capital Management
+860,1014,Alto Pharmacy,SoftBank Group
+861,724,Amagi,Mayfield
+861,27,Amagi,Accel
+861,799,Amagi,Norwest Venture Partners
+862,599,Amount,Invus Group
+862,521,Amount,Hanaco Venture Capital
+862,1197,Amount,WestCap Group
+863,703,Amperity,Madrona Venture Group
+863,1102,Amperity,Tiger Global Management
+863,702,Amperity,Madera Technology Partners
+864,80,Anyscale,Andreessen Horowitz
+864,595,Anyscale,Intel Capital
+864,422,Anyscale,Foundation Capital
+865,80,Aptos,Andreessen Horowitz
+865,275,Aptos,Coinbase Ventures
+865,1102,Aptos,Tiger Global Management
+866,1060,Aqua Security,TLV Partners
+866,681,Aqua Security,Lightspeed Venture Partners
+866,695,Aqua Security,M12
+867,42,Assembly,Advent International
+867,834,Assembly,PSG
+867,875,Assembly,Providence Equity Partners
+868,1175,Assent,Vista Equity Partners
+868,1190,Assent,Warburg Pincus
+868,407,Assent,First Ascent Ventures
+869,668,Augury,Lerer Hippeau
+869,758,Augury,Munich Re Ventures
+869,356,Augury,Eclipse Ventures
+870,665,Axelar,Lemniscap VC
+870,795,Axelar,North Island Ventures
+870,863,Axelar,Polychain Capital
+871,195,Axiom Space,C5 Capital
+871,532,Axiom Space,Hemisphere Ventures
+871,1090,Axiom Space,The Venture Collective
+872,1224,Banma Network Technologies,Yunfeng Capital
+872,943,Banma Network Technologies,SDIC Innovation Investment Management
+872,973,Banma Network Technologies,Shang Qi Capital
+873,142,BeiBei,Banyan Capital
+873,774,BeiBei,New Horizon Capital
+873,563,BeiBei,IDG Capital Partners
+874,1205,BenevolentAI,Woodford Investment Management
+875,89,Berlin Brands Group,Ardian
+875,132,Berlin Brands Group,Bain Capital
+876,879,Betterfly,QED Investors
+876,310,Betterfly,DST Global
+876,369,Betterfly,Endeavor
+877,470,BitFury,Georgian Co-Investment Fund
+877,1244,BitFury,iTech Capital
+877,455,BitFury,Galaxy Digital
+878,27,BlackBuck,Accel
+878,959,BlackBuck,Sands Capital
+878,596,BlackBuck,International Finance Corporation
+879,410,Bluecore,FirstMark Capital
+879,471,Bluecore,Georgian Partners
+879,799,Bluecore,Norwest Venture Partners
+880,17,BlueVoyant,8VC
+880,672,BlueVoyant,Liberty Strategic Capital
+880,357,BlueVoyant,Eden Global Partners
+881,757,bolttech,Mundi Ventures
+881,334,bolttech,Doqling Capital Partners
+881,34,bolttech,Activant Capital
+882,1183,Boom Supersonic,WRVI Capital
+882,212,Boom Supersonic,Caffeinated Capital
+882,1217,Boom Supersonic,Y Combinator
+883,957,Bringg,Salesforce Ventures
+883,1246,Bringg,next47
+883,847,Bringg,Pereg Ventures
+884,1138,C2FO,Union Square Ventures
+884,1044,C2FO,Summerhill Venture Partners
+884,738,C2FO,Mithril Capital Management
+885,1096,Cadence,Thrive Capital
+885,465,Cadence,General Catalyst
+885,271,Cadence,Coatue Management
+886,431,CAIS,Franklin Templeton
+886,752,CAIS,Motive Partners
+886,88,CAIS,Apollo Global Management
+887,681,Cameo,Lightspeed Venture Partners
+887,644,Cameo,Kleiner Perkins Caufield & Byers
+887,826,Cameo,Origin Ventures
+888,1096,Capsule,Thrive Capital
+888,343,Capsule,Durable Capital Partners
+888,439,Capsule,G Squared
+889,1149,CargoX,Valor Capital Group
+889,677,CargoX,Lightrock
+889,1014,CargoX,SoftBank Group
+890,996,Carro,SingTel Innov8
+890,63,Carro,Alpha JWC Ventures
+890,482,Carro,Golden Gate Ventures
+891,132,Carson Group,Bain Capital
+892,145,CHEQ,Battery Ventures
+892,1102,CHEQ,Tiger Global Management
+892,522,CHEQ,Hanaco Ventures
+893,504,Chronosphere,Greylock Partners
+893,694,Chronosphere,Lux Capital
+893,464,Chronosphere,General Atlantic
+894,80,Cider,Andreessen Horowitz
+894,310,Cider,DST Global
+894,562,Cider,IDG Capital
+895,310,Clara,DST Global
+895,465,Clara,General Catalyst
+895,742,Clara,Monashees+
+896,76,Clearcover,American Family Ventures
+896,289,Clearcover,Cox Enterprises
+896,807,Clearcover,OMERS Ventures
+897,1119,CommerceIQ,Trinity Ventures
+897,703,CommerceIQ,Madrona Venture Group
+897,976,CommerceIQ,Shasta Ventures
+898,33,Contrast Security,Acero Capital
+898,465,Contrast Security,General Catalyst
+898,695,Contrast Security,M12
+899,679,Darwinbox,Lightspeed India Partners
+899,971,Darwinbox,Sequoia Capital India
+899,370,Darwinbox,Endiya Partners
+900,1176,Dental Monitoring,Vitruvian Partners
+900,731,Dental Monitoring,Merieux Equity Partners
+900,1038,Dental Monitoring,Straumann
+901,1032,DianRong,Standard Chartered
+901,404,DianRong,FinSight Ventures
+901,43,DianRong,Affirma Capital
+902,288,Drata,Cowboy Ventures
+902,660,Drata,Leaders Fund
+902,446,Drata,GGV Capital
+903,154,DriveNets,Bessemer Venture Partners
+903,854,DriveNets,Pitango Venture Capital
+903,301,DriveNets,D1 Capital Partners
+904,756,Dune Analytics,Multicoin Capital
+904,271,Dune Analytics,Coatue Management
+904,337,Dune Analytics,Dragonfly Capital Partners
+905,1082,Dxy.cn,Tencent Holdings
+905,303,Dxy.cn,DCM Ventures
+906,388,EBANX,FTV Capital
+906,369,EBANX,Endeavor
+907,325,EcoFlow,Delian Capital
+907,250,EcoFlow,China International Capital Corporation
+907,970,EcoFlow,Sequoia Capital China
+908,867,Electric,Primary Venture Partners
+908,154,Electric,Bessemer Venture Partners
+908,525,Electric,Harmonic Growth Partners
+909,805,Emerging Markets Property Group,OLX Group
+909,628,Emerging Markets Property Group,KCK Group
+909,350,Emerging Markets Property Group,EXOR Seeds
+910,782,Esusu,Next Play Ventures
+910,1226,Esusu,Zeal Capital Partners
+910,1014,Esusu,SoftBank Group
+911,111,Evidation,B Capital Group
+911,443,Evidation,GE Ventures
+911,726,Evidation,McKesson Ventures
+912,836,Expel,Paladin Capital Group
+912,502,Expel,Greycroft
+912,961,Expel,Scale Venture Partners
+913,584,Fabric,Innovation Endeavors
+913,52,Fabric,Aleph
+913,1076,Fabric,Temasek
+914,475,Feedzai,Global Founders Capital
+914,977,Feedzai,Shea Ventures
+914,502,Feedzai,Greycroft
+915,27,Fever Labs,Accel
+915,4,Fever Labs,14W
+915,451,Fever Labs,GS Growth
+916,152,Fiture,Bertelsmann Asia Investments
+916,970,Fiture,Sequoia Capital China
+916,762,Fiture,NIO Capital
+917,653,FLASH,L Catterton
+917,1114,FLASH,Trellis Partners
+917,1175,FLASH,Vista Equity Partners
+918,941,Flash Express,SCB 10X
+918,650,Flash Express,Krungsri Finnovate
+918,1238,Flash Express,eWTP Capital
+919,871,FlashEx,Prometheus Capital
+919,716,FlashEx,Matrix Partners China
+919,606,FlashEx,JD Capital Management
+920,1063,Fractal Analytics,TPG Capital
+920,87,Fractal Analytics,Apax Partners
+920,1054,Fractal Analytics,TA Associates
+921,32,Freshbooks,Accomplice
+921,809,Freshbooks,Oak Investment Partners
+921,471,Freshbooks,Georgian Partners
+922,562,FXiaoKe,IDG Capital
+922,796,FXiaoKe,Northern Light Venture Capital
+922,303,FXiaoKe,DCM Ventures
+923,863,Gauntlet Networks,Polychain Capital
+923,838,Gauntlet Networks,Paradigm
+923,919,Gauntlet Networks,Ribbit Capital
+924,1178,Geek+,Volcanics Ventures
+924,1164,Geek+,Vertex Ventures China
+924,1190,Geek+,Warburg Pincus
+925,504,Gelato,Greylock Partners
+925,490,Gelato,Google Ventures
+925,157,Gelato,BlackRock
+926,1200,Glia,Wildcat Capital Management
+926,586,Glia,Insight Partners
+926,1104,Glia,Tola Capital
+927,1217,GO1,Y Combinator
+927,695,GO1,M12
+927,947,GO1,SEEK
+928,1056,Groq,TDK Ventures
+928,1010,Groq,Social Capital
+928,301,Groq,D1 Capital Partners
+929,478,Hailo,Glory Ventures
+929,710,Hailo,Maniv Mobility
+930,888,Haomao.AI,Qualcomm Ventures
+930,789,Haomao.AI,Nine Intelligence Capital
+930,536,Haomao.AI,Hillhouse Capital Management
+931,786,Hasura,Nexus Venture Partners
+931,1163,Hasura,Vertex Ventures
+931,954,Hasura,STRIVE
+932,1082,HAYDON,Tencent Holdings
+932,536,HAYDON,Hillhouse Capital Management
+933,638,Heyday,Khosla Ventures
+933,465,Heyday,General Catalyst
+933,1168,Heyday,Victory Park Capital
+934,472,HMD Global,Ginko Ventures
+935,1074,Hotmart,Technology Crossover Ventures
+935,57,Hotmart,Alkeon Capital Management
+935,464,Hotmart,General Atlantic
+936,421,Huike Group,Fosun RZ Capital
+936,811,Huike Group,Oceanwide Holdings
+936,979,Huike Group,Shenzhen Qianhe Capital Management Co.
+937,1202,Human Interest,Wing Venture Capital
+937,1005,Human Interest,Slow Ventures
+937,1133,Human Interest,Uncork Capital
+938,647,Ibotta,Koch Disruptive Technologies
+938,1073,Ibotta,Teamworthy Ventures
+938,446,Ibotta,GGV Capital
+939,1081,iCarbonX,Tencent
+939,1153,iCarbonX,Vcanbio
+940,754,iFood,Movile
+940,622,iFood,Just Eat
+940,765,iFood,Naspers
+941,101,InFarm,Atomico
+941,521,InFarm,Hanaco Venture Capital
+941,1120,InFarm,TriplePoint Capital
+942,815,Infobip,One Equity Partners
+943,837,Injective Protocol,Pantera Capital
+943,211,Injective Protocol,Cadenza Ventures
+943,161,Injective Protocol,BlockTower Capital
+944,122,Intellifusion,BOC International
+944,1106,Intellifusion,TopoScend Capital
+944,544,Intellifusion,Hongxiu VC
+945,644,Interos,Kleiner Perkins Caufield & Byers
+945,788,Interos,NightDragon Security
+945,1155,Interos,Venrock
+946,42,Iodine Software,Advent International
+946,135,Iodine Software,Bain Capital Ventures
+946,992,Iodine Software,Silversmith Capital Partners
+947,468,JoyTunes,Genesis Partners
+947,52,JoyTunes,Aleph
+947,586,JoyTunes,Insight Partners
+948,151,Kendra Scott,Berkshire Partners
+948,799,Kendra Scott,Norwest Venture Partners
+949,198,Kitopi,CE-Ventures
+949,116,Kitopi,BECO Capital
+949,792,Kitopi,Nordstar
+950,1055,KnowBox,TAL Education Group
+950,664,KnowBox,Legend Star
+950,55,KnowBox,Alibaba Group
+951,547,Kopi Kenangan,Horizons Ventures
+951,971,Kopi Kenangan,Sequoia Capital India
+951,63,Kopi Kenangan,Alpha JWC Ventures
+952,15,Lamabang,5Y Capital
+952,716,Lamabang,Matrix Partners China
+952,626,Lamabang,K2VC
+953,80,LayerZero Labs,Andreessen Horowitz
+953,390,LayerZero Labs,FTX Ventures
+953,1102,LayerZero Labs,Tiger Global Management
+954,638,Lessen,Khosla Ventures
+954,465,Lessen,General Catalyst
+954,767,Lessen,Navitas Capital
+955,821,LetsGetChecked,Optum Ventures
+955,886,LetsGetChecked,Qiming Venture Partners
+955,1113,LetsGetChecked,Transformation Capital
+956,10,Licious,3one4 Capital Partners
+956,153,Licious,Bertelsmann India Investments
+956,1166,Licious,Vertex Ventures SE Asia
+957,252,LinkDoc Technology,China Investment Corporation
+957,771,LinkDoc Technology,New Enterprise Associates
+958,961,Locus Robotics,Scale Venture Partners
+958,176,Locus Robotics,Bond
+958,1102,Locus Robotics,Tiger Global Management
+959,29,Lookout,Accel Partners
+959,504,Lookout,Greylock Partners
+959,691,Lookout,Lowercase Capital
+960,776,Lydia,NewAlpha
+960,1211,Lydia,XAnge Private Equity
+960,1082,Lydia,Tencent Holdings
+961,415,MadeiraMadeira,Flybridge Capital Partners
+961,1014,MadeiraMadeira,SoftBank Group
+961,742,MadeiraMadeira,Monashees+
+962,750,Maimai,Morningside Venture Capital
+962,562,Maimai,IDG Capital
+962,303,Maimai,DCM Ventures
+963,760,Mammoth Biosciences,NFX
+963,858,Mammoth Biosciences,Plum Alley
+963,724,Mammoth Biosciences,Mayfield
+964,662,Masterworks,Left Lane Capital
+964,456,Masterworks,Galaxy Interactive
+964,1121,Masterworks,Tru Arrow Partners
+965,399,Maven Clinic,Female Founders Fund
+965,808,Maven Clinic,Oak HC/FT Partners
+965,969,Maven Clinic,Sequoia Capital
+966,987,MediaMath,Silicon Valley Bank
+966,879,MediaMath,QED Investors
+966,380,MediaMath,European Founders Fund
+967,45,Meero,Aglae Ventures
+967,475,Meero,Global Founders Capital
+967,72,Meero,Alven Capital
+968,27,Mensa Brands,Accel
+968,393,Mensa Brands,Falcon Edge Capital
+968,799,Mensa Brands,Norwest Venture Partners
+969,970,Mia.com,Sequoia Capital China
+969,1229,Mia.com,ZhenFund
+969,625,Mia.com,K2 Ventures
+970,465,Minio,General Catalyst
+970,786,Minio,Nexus Venture Partners
+970,326,Minio,Dell Technologies Capital
+971,970,Mobvoi,Sequoia Capital China
+971,949,Mobvoi,SIG Asia Investments
+971,1229,Mobvoi,ZhenFund
+972,446,Moka,GGV Capital
+972,452,Moka,GSR Ventures
+972,432,Moka,FreesFund
+973,999,Momenta,Sinovation Ventures
+973,1082,Momenta,Tencent Holdings
+973,970,Momenta,Sequoia Capital China
+974,39,Morning Consult,Advance Venture Partners
+974,1049,Morning Consult,Susquehanna Growth Equity
+974,693,Morning Consult,Lupa Systems
+975,583,Movile,Innova Capital - FIP
+975,7,Movile,3G Capital Management
+975,874,Movile,Prosus Ventures
+976,27,Mux,Accel
+976,273,Mux,Cobalt Capital
+976,80,Mux,Andreessen Horowitz
+977,313,Nature's Fynd,Danone Manifesto Ventures
+977,5,Nature's Fynd,1955 Capital
+977,184,Nature's Fynd,Breakthrough Energy Ventures
+978,610,Newlink Group,JOY Capital
+978,762,Newlink Group,NIO Capital
+978,170,Newlink Group,Blueflame Capital
+979,562,News Break,IDG Capital
+979,430,News Break,Francisco Partners
+979,1229,News Break,ZhenFund
+980,833,Newsela,Owl Ventures
+980,1074,Newsela,Technology Crossover Ventures
+980,1070,Newsela,Tao Capital Partners
+981,1166,NIUM,Vertex Ventures SE Asia
+981,475,NIUM,Global Founders Capital
+981,1172,NIUM,Visa Ventures
+982,464,NoBroker,General Atlantic
+982,365,NoBroker,Elevation Capital
+982,117,NoBroker,BEENEXT
+983,586,Noname Security,Insight Partners
+983,681,Noname Security,Lightspeed Venture Partners
+983,298,Noname Security,CyberStarts
+984,598,Numbrs,Investment Corporation of Dubai
+984,229,Numbrs,Centralway
+985,1127,Omada Health,U.S. Venture Partners
+985,1235,Omada Health,dRx Capital
+985,80,Omada Health,Andreessen Horowitz
+986,657,Omio,Lakestar
+986,145,Omio,Battery Ventures
+986,771,Omio,New Enterprise Associates
+987,1076,ONE,Temasek
+987,512,ONE,Guggenheim Investments
+987,882,ONE,Qatar Investment Authority
+988,586,OpenWeb,Insight Partners
+988,67,OpenWeb,AltaIR Capital
+988,793,OpenWeb,Norma Investments
+989,895,Orbbec Technology,R-Z Capital
+989,499,Orbbec Technology,Green Pine Capital Partners
+989,935,Orbbec Technology,SAIF Partners China
+990,681,Orca Bio,Lightspeed Venture Partners
+990,317,Orca Bio,Data Collective
+990,17,Orca Bio,8VC
+991,32,Orchard,Accomplice
+991,623,Orchard,Juxtapose
+991,410,Orchard,FirstMark Capital
+992,490,Owkin,Google Ventures
+992,226,Owkin,Cathay Innovation
+992,763,Owkin,NJF Capital
+993,910,PandaDoc,Rembrandt Venture Partners
+993,695,PandaDoc,M12
+993,70,PandaDoc,Altos Ventures
+994,816,Pat McGrath Labs,One Luxury Group
+994,379,Pat McGrath Labs,Eurazeo
+995,970,PatSnap,Sequoia Capital China
+995,981,PatSnap,Shunwei Capital Partners
+995,889,PatSnap,Qualgro
+996,351,Payhawk,Earlybird Venture Capital
+996,366,Payhawk,Eleven Ventures
+996,879,Payhawk,QED Investors
+997,25,Pentera,AWZ Ventures
+997,159,Pentera,Blackstone
+997,586,Pentera,Insight Partners
+998,877,Pet Circle,Prysm Capital
+998,130,Pet Circle,Baillie Gifford & Co.
+998,1057,Pet Circle,TDM Growth Partners
+999,969,PicsArt,Sequoia Capital
+999,303,PicsArt,DCM Ventures
+999,586,PicsArt,Insight Partners
+1000,485,PLACE,Goldman Sachs Asset Management
+1000,8,PLACE,3L
+1001,402,Placer.ai,Fifth Wall Ventures
+1001,605,Placer.ai,JBV Capital
+1001,90,Placer.ai,Array Ventures
+1002,1025,Playco,Sozo Ventures
+1002,212,Playco,Caffeinated Capital
+1002,969,Playco,Sequoia Capital
+1003,310,Poizon,DST Global
+1003,970,Poizon,Sequoia Capital China
+1003,460,Poizon,Gaorong Capital
+1004,1195,PPRO,Wellington Management
+1004,379,PPRO,Eurazeo
+1004,265,PPRO,Citi Ventures
+1005,186,Printful,Bregal Sagemount
+1006,586,Quantum Metric,Insight Partners
+1006,135,Quantum Metric,Bain Capital Ventures
+1007,1138,Quizlet,Union Square Ventures
+1007,70,Quizlet,Altos Ventures
+1007,287,Quizlet,Costanoa Ventures
+1008,497,RapidAPI,Green Bay Ventures
+1008,695,RapidAPI,M12
+1008,80,RapidAPI,Andreessen Horowitz
+1009,475,Razor,Global Founders Capital
+1009,11,Razor,468 Capital
+1009,904,Razor,Redalpine Venture Partners
+1010,990,Red Ventures,Silver Lake Partners
+1010,464,Red Ventures,General Atlantic
+1011,1071,REEF Technology,Target Global
+1011,1130,REEF Technology,UBS Asset Management
+1011,755,REEF Technology,Mubadala Capital
+1012,629,ReliaQuest,KKR
+1012,388,ReliaQuest,FTV Capital
+1012,1079,ReliaQuest,Ten Eleven Ventures
+1013,624,Revolution Precrafted,K2 Global
+1013,13,Revolution Precrafted,500 Startups
+1014,62,Rothy's,Alpargatas
+1014,451,Rothy's,GS Growth
+1014,681,Rothy's,Lightspeed Venture Partners
+1015,1102,SaltPay,Tiger Global Management
+1015,529,SaltPay,Hedosophia
+1016,1029,Savage X Fenty,Speedinvest
+1016,1147,Savage X Fenty,Valar Ventures
+1016,1139,Savage X Fenty,Uniqa Ventures
+1017,395,Scalapay,Fasanara Capital
+1017,1102,Scalapay,Tiger Global Management
+1017,137,Scalapay,Baleen Capital
+1018,101,Scandit,Atomico
+1018,761,Scandit,NGP Capital
+1018,490,Scandit,Google Ventures
+1019,771,Sentry,New Enterprise Associates
+1019,27,Sentry,Accel
+1019,176,Sentry,Bond
+1020,80,Shield AI,Andreessen Horowitz
+1020,540,Shield AI,Homebrew
+1020,860,Shield AI,Point72 Ventures
+1021,505,Shift Technology,Griffin Gaming Partners
+1021,80,Shift Technology,Andreessen Horowitz
+1021,145,Shift Technology,Battery Ventures
+1022,554,ShipBob,Hyde Park Venture Partners
+1022,435,ShipBob,FundersClub
+1022,135,ShipBob,Bain Capital Ventures
+1023,1162,Shippo,Version One Ventures
+1023,1133,Shippo,Uncork Capital
+1023,154,Shippo,Bessemer Venture Partners
+1024,496,Sidecar Health,GreatPoint Ventures
+1024,1102,Sidecar Health,Tiger Global Management
+1024,728,Sidecar Health,Menlo Ventures
+1025,1138,Sift,Union Square Ventures
+1025,586,Sift,Insight Partners
+1025,1027,Sift,Spark Capital
+1026,80,Skydio,Andreessen Horowitz
+1026,593,Skydio,Institutional Venture Partners
+1026,27,Skydio,Accel
+1027,513,Slice,Gunosy Capital
+1027,172,Slice,Blume Ventures
+1027,316,Slice,Das Capital
+1028,614,SmartAsset,Javelin Venture Partners
+1028,1067,SmartAsset,TTV Capital
+1028,849,SmartAsset,Peterson Ventures
+1029,484,SMS Assist,Goldman Sachs
+1029,589,SMS Assist,Insights Venture Partners
+1029,869,SMS Assist,Pritzker Group Venture Capital
+1030,80,SnapLogic,Andreessen Horowitz
+1030,1115,SnapLogic,Triangle Peak Partners
+1030,573,SnapLogic,Ignition Partners
+1031,504,Snorkel AI,Greylock Partners
+1031,490,Snorkel AI,Google Ventures
+1031,157,Snorkel AI,BlackRock
+1032,1123,Solo.io,True Ventures
+1032,69,Solo.io,Altimeter Capital
+1032,905,Solo.io,Redpoint Ventures
+1033,1082,SoundHound,Tencent Holdings
+1033,1186,SoundHound,Walden Venture Capital
+1033,474,SoundHound,Global Catalyst Partnera
+1034,1037,Splashtop,Storm Ventures
+1034,305,Splashtop,DFJ DragonFund
+1034,771,Splashtop,New Enterprise Associates
+1035,207,Standard,CRV
+1035,1217,Standard,Y Combinator
+1035,581,Standard,Initialized Capital
+1036,576,Stytch,Index Ventures
+1036,149,Stytch,Benchmark
+1036,1096,Stytch,Thrive Capital
+1037,576,Swile,Index Ventures
+1037,564,Swile,IDInvest Partners
+1037,314,Swile,Daphni
+1038,868,Tarana Wireless,Prime Movers Lab
+1038,638,Tarana Wireless,Khosla Ventures
+1038,556,Tarana Wireless,I Squared Capital
+1039,715,TechStyle Fashion Group,Matrix Partners
+1039,842,TechStyle Fashion Group,Passport Capital
+1039,917,TechStyle Fashion Group,Rho Ventures
+1040,356,TensTorrent,Eclipse Ventures
+1040,401,TensTorrent,Fidelity Investments
+1040,745,TensTorrent,Moore Capital Management
+1041,245,TERMINUS Technology,China Everbright Limited
+1041,562,TERMINUS Technology,IDG Capital
+1041,1241,TERMINUS Technology,iFLYTEK
+1042,970,Tezign,Sequoia Capital China
+1042,683,Tezign,Linear Venture
+1042,528,Tezign,Hearst Ventures
+1043,993,The Zebra,Silverton Partners
+1043,27,The Zebra,Accel
+1043,138,The Zebra,Ballast Point Ventures
+1044,797,Thirty Madison,Northzone Ventures
+1044,721,Thirty Madison,Maveron
+1044,618,Thirty Madison,Johnson & Johnson Innovation
+1045,190,Thought Machine,British Patient Capital
+1045,945,Thought Machine,SEB Venture Capital
+1045,571,Thought Machine,IQ Capital
+1046,771,Timescale,New Enterprise Associates
+1046,149,Timescale,Benchmark
+1046,1126,Timescale,Two Sigma Ventures
+1047,586,Tractable,Insight Partners
+1047,573,Tractable,Ignition Partners
+1047,471,Tractable,Georgian Partners
+1048,441,Tresata,GCP Capital Partners
+1049,969,TrialSpark,Sequoia Capital
+1049,1096,TrialSpark,Thrive Capital
+1049,1023,TrialSpark,Sound Ventures
+1050,84,TrueLayer,Anthemis
+1050,282,TrueLayer,Connect Ventures
+1050,797,TrueLayer,Northzone Ventures
+1051,156,Unico,Big Bets
+1051,464,Unico,General Atlantic
+1051,951,Unico,SOFTBANK Latin America Ventures
+1052,388,Vagaro,FTV Capital
+1053,27,Vedantu,Accel
+1053,1102,Vedantu,Tiger Global Management
+1053,813,Vedantu,Omidyar Network
+1054,1227,Veev,Zeev Ventures
+1054,176,Veev,Bond
+1054,402,Veev,Fifth Wall Ventures
+1055,969,Vise,Sequoia Capital
+1055,426,Vise,Founders Fund
+1055,160,Vise,Bling Capital
+1056,422,Visier,Foundation Capital
+1056,1045,Visier,Summit Partners
+1056,37,Visier,Adams Street Partners
+1057,1181,VOI,Vostok New Ventures
+1057,1087,VOI,The Raine Group
+1057,136,VOI,Balderton Capital
+1058,29,Vox Media,Accel Partners
+1058,278,Vox Media,Comcast Ventures
+1058,464,Vox Media,General Atlantic
+1059,1119,VTS,Trinity Ventures
+1059,402,VTS,Fifth Wall Ventures
+1059,819,VTS,OpenView Venture Partners
+1060,644,Watershed,Kleiner Perkins Caufield & Byers
+1060,969,Watershed,Sequoia Capital
+1061,271,Weights & Biases,Coatue Management
+1061,586,Weights & Biases,Insight Partners
+1061,1119,Weights & Biases,Trinity Ventures
+1062,970,WeLab,Sequoia Capital China
+1062,568,WeLab,ING
+1062,54,WeLab,Alibaba Entrepreneurs Fund
+1063,935,Womai,SAIF Partners China
+1063,127,Womai,Baidu
+1063,562,Womai,IDG Capital
+1064,376,Wrapbook,Equal Ventures
+1064,1133,Wrapbook,Uncork Capital
+1064,80,Wrapbook,Andreessen Horowitz
+1065,27,Xendit,Accel
+1065,1217,Xendit,Y Combinator
+1065,74,Xendit,Amasia
+1066,353,XForcePlus,Eastern Bell Capital
+1066,312,XForcePlus,Danhua Capital
+1066,699,XForcePlus,MSA Capital
+1067,269,YH Global,Co-Energy Finance
+1067,494,YH Global,Grandland
+1068,898,YipitData,RRE Ventures+
+1068,534,YipitData,Highland Capital Partners
+1068,1086,YipitData,The Carlyle Group
+1069,716,Yunxuetang,Matrix Partners China
+1069,970,Yunxuetang,Sequoia Capital China
+1069,552,Yunxuetang,Hundreds Capital
+1070,625,Zhaogang,K2 Ventures
+1070,716,Zhaogang,Matrix Partners China
+1070,562,Zhaogang,IDG Capital
+1071,14,Zhuan Zhuan,58.com
+1071,1082,Zhuan Zhuan,Tencent Holdings
+1072,1216,Zihaiguo,Xingwang Investment Management
+1072,238,Zihaiguo,China Capital Investment Group
+1072,716,Zihaiguo,Matrix Partners China
+1073,558,Zopa,IAG Capital Partners
+1073,103,Zopa,Augmentum Fintech
+1073,797,Zopa,Northzone Ventures
+1074,803,Zwift,Novator Partners
+1074,1122,Zwift,True
+1074,227,Zwift,Causeway Media Partners
